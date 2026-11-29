@@ -1,0 +1,88 @@
+{
+  "datum": "2026-11-29",
+  "rezepte": [
+    {
+      "name": "Älplermagronen mit Apfelmus",
+      "beschreibung": "Das Schweizer Hüttenessen: Nudeln und Kartoffeln in einem Topf gegart, mit würzigem Bergkäse und Sahne verrührt und mit knusprigen Röstzwiebeln getoppt. Dazu kühles Apfelmus – perfekt für einen kalten Sonntag.",
+      "kueche": "schweizerisch",
+      "typ": "Pasta",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 10,
+      "portionen": 2,
+      "zutaten": [
+        "250 g festkochende Kartoffeln",
+        "150 g Hörnchennudeln oder Makkaroni",
+        "2 Stück Zwiebeln",
+        "2 EL Butter",
+        "100 ml Milch",
+        "100 ml Sahne",
+        "100 g Appenzeller oder Bergkäse (gerieben)",
+        "1 Prise Muskatnuss",
+        "200 g Apfelmus",
+        "½ Bund Schnittlauch",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Einen großen Topf Salzwasser aufsetzen. Kartoffeln schälen und in 1–1,5 cm große Würfel schneiden.",
+        { "text": "Kartoffelwürfel ins kochende Salzwasser geben und 5 Minuten vorgaren.", "timer_min": 5 },
+        { "text": "Nudeln zu den Kartoffeln geben und alles zusammen 9–10 Minuten kochen, bis beides gar ist.", "timer_min": 9 },
+        { "text": "Währenddessen Zwiebeln in feine Ringe schneiden und in 1½ EL Butter bei mittlerer Hitze 8–10 Minuten goldbraun und knusprig braten. Leicht salzen.", "timer_min": 8 },
+        "Nudeln und Kartoffeln abgießen und zurück in den Topf geben. Milch, Sahne und restliche Butter zugeben, kurz aufkochen.",
+        "Topf vom Herd nehmen, Käse unterrühren, bis er schmilzt. Mit Salz, Pfeffer und Muskat abschmecken.",
+        "Auf Teller verteilen, Röstzwiebeln und Schnittlauchröllchen darübergeben und mit Apfelmus servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Wasser aufsetzen, Kartoffeln würfeln",
+        "Kartoffeln vorgaren, dann Nudeln dazu",
+        "Parallel Zwiebeln knusprig braten",
+        "Abgießen, mit Sahne und Käse verrühren",
+        "Mit Röstzwiebeln und Apfelmus servieren"
+      ],
+      "utensilien": ["Großer Topf (ca. 3 l)", "Pfanne (ca. 26 cm)", "Sieb", "Reibe", "Schneidebrett und Messer"],
+      "vorab": ["Wasser für Kartoffeln und Nudeln aufsetzen"]
+    },
+    {
+      "name": "Rahmschwammerl mit Semmelknödeln",
+      "beschreibung": "Bayerischer Wirtshausklassiker für daheim: fluffige Semmelknödel aus Knödelbrot mit einer cremigen Pilzsauce voller Petersilie. Einfach, herbstlich und sehr sättigend.",
+      "kueche": "bayerisch",
+      "typ": "Pfannengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 30,
+      "portionen": 2,
+      "zutaten": [
+        "150 g Knödelbrot (Semmelwürfel)",
+        "200 ml Milch",
+        "2 Stück Zwiebeln",
+        "2 EL Butter",
+        "2 Eier",
+        "1 Bund glatte Petersilie",
+        "1 Prise Muskatnuss",
+        "400 g braune Champignons",
+        "150 ml Gemüsebrühe",
+        "100 ml Sahne",
+        "1 TL Zitronensaft",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        { "text": "Milch lauwarm erwärmen, über das Knödelbrot gießen, untermischen und 10 Minuten ziehen lassen.", "timer_min": 10 },
+        "Währenddessen 1 Zwiebel fein würfeln und in ½ EL Butter glasig dünsten. Die Hälfte der Petersilie fein hacken. Einen großen Topf Salzwasser aufsetzen.",
+        "Zwiebel, gehackte Petersilie, Eier, 1 TL Salz und Muskat zum Knödelbrot geben und gut verkneten. Mit nassen Händen 4 Knödel formen.",
+        { "text": "Knödel ins siedende (nicht sprudelnde) Salzwasser legen und 20 Minuten gar ziehen lassen.", "timer_min": 20 },
+        { "text": "Inzwischen Pilze putzen und in Scheiben schneiden, zweite Zwiebel würfeln. Pilze in der restlichen Butter bei hoher Hitze 5 Minuten kräftig anbraten, Zwiebel zugeben und 2 Minuten mitbraten.", "timer_min": 5 },
+        { "text": "Mit Brühe und Sahne ablöschen und 5 Minuten sämig einköcheln lassen. Mit Salz, Pfeffer und Zitronensaft abschmecken, restliche Petersilie hacken und unterrühren.", "timer_min": 5 },
+        "Knödel mit einer Schaumkelle aus dem Wasser heben und mit den Rahmschwammerln servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Knödelbrot einweichen, Zwiebel dünsten",
+        "Knödelteig kneten, Knödel formen",
+        "20 min ziehen lassen – währenddessen Pilze schneiden",
+        "Pilze anbraten, mit Sahne einköcheln",
+        "Knödel herausheben und servieren"
+      ],
+      "utensilien": ["Große Schüssel", "Großer Topf (ca. 4 l)", "Große Pfanne (ca. 28 cm)", "Kleiner Topf für die Milch", "Schaumkelle"],
+      "vorab": ["Eier aus dem Kühlschrank nehmen"]
+    }
+  ]
+}

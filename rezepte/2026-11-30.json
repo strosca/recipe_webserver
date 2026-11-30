@@ -1,0 +1,89 @@
+{
+  "datum": "2026-11-30",
+  "rezepte": [
+    {
+      "name": "Brokkoli-Quiche mit Ziegenkäse",
+      "beschreibung": "Knuspriger Mürbeteig, eine zarte Eier-Schmand-Füllung, grüne Brokkoliröschen und cremiger Ziegenkäse. Dazu ein paar Walnüsse – ein unkompliziertes Ofengericht für einen grauen Novemberabend.",
+      "kueche": "französisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 35,
+      "portionen": 2,
+      "zutaten": [
+        "1 Packung Quiche- oder Mürbeteig (Kühlregal, ca. 275 g)",
+        "1 Kopf Brokkoli (ca. 400 g)",
+        "1 Stück rote Zwiebel",
+        "3 Eier",
+        "200 g Schmand",
+        "50 ml Milch",
+        "100 g Ziegenfrischkäse (Rolle)",
+        "1 Handvoll Walnusskerne",
+        "1 TL getrockneter Thymian",
+        "1 Prise Muskatnuss",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Wasser in einem Topf aufkochen.",
+        "Teig mit dem Backpapier in die Form legen, Rand andrücken und den Boden mehrmals mit einer Gabel einstechen.",
+        { "text": "Brokkoli in kleine Röschen teilen, den Strunk schälen und würfeln. Alles 3 Minuten in Salzwasser blanchieren und gut abtropfen lassen.", "timer_min": 3 },
+        "Zwiebel in feine Streifen schneiden. Eier, Schmand und Milch verquirlen und mit Thymian, Muskat, Salz und Pfeffer kräftig würzen.",
+        "Brokkoli und Zwiebel auf dem Teig verteilen, Eiermasse darübergießen. Ziegenkäse in Scheiben darauflegen und grob gehackte Walnüsse darüberstreuen.",
+        { "text": "Quiche im unteren Drittel des Ofens 30–35 Minuten backen, bis die Füllung gestockt und der Rand goldbraun ist.", "timer_min": 30 },
+        { "text": "Kurz ruhen lassen, dann in Stücke schneiden und servieren.", "timer_min": 5 }
+      ],
+      "tags": ["vegetarisch"],
+      "ablauf": [
+        "Ofen vorheizen, Wasser aufsetzen",
+        "Teig in die Form, Brokkoli blanchieren",
+        "Eiermasse rühren, Quiche belegen",
+        "30–35 min backen – Zeit zum Aufräumen",
+        "5 min ruhen lassen, anschneiden"
+      ],
+      "utensilien": ["Quiche- oder Tarteform (ca. 26 cm)", "Topf", "Sieb", "Schüssel", "Schneebesen", "Schneidebrett und Messer"],
+      "vorab": ["Ofen auf 200 °C vorheizen", "Teig 10 min vorher aus dem Kühlschrank nehmen"]
+    },
+    {
+      "name": "Dänische Frikadeller mit Rotkohl und Kartoffeln",
+      "beschreibung": "Saftige, flache Frikadeller nach dänischer Art, in Butter gebraten, dazu Salzkartoffeln, süß-säuerlicher Rotkohl und eine schnelle Bratensauce. Hyggeliges Wohlfühlessen, das mit veganem Hack genauso gut klappt.",
+      "kueche": "dänisch",
+      "typ": "Pfannengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 15,
+      "portionen": 2,
+      "zutaten": [
+        "500 g festkochende Kartoffeln",
+        "250 g veganes Hack (oder Rinderhack)",
+        "1 Stück Zwiebel",
+        "1 Ei",
+        "2 EL Semmelbrösel",
+        "50 ml Milch",
+        "½ TL Piment (gemahlen)",
+        "2 EL Butter",
+        "1 Glas Rotkohl (ca. 350 g)",
+        "200 ml Gemüsebrühe",
+        "1 TL Speisestärke",
+        "½ Bund Petersilie",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        { "text": "Kartoffeln schälen, halbieren und in Salzwasser 18–20 Minuten gar kochen.", "timer_min": 18 },
+        "Währenddessen Zwiebel sehr fein würfeln. Hack mit Zwiebel, Ei, Semmelbröseln, Milch, Piment, ½ TL Salz und Pfeffer gut verkneten.",
+        "Mit einem Esslöffel 6–8 flache, ovale Frikadeller formen.",
+        { "text": "Butter in der Pfanne erhitzen und die Frikadeller bei mittlerer Hitze pro Seite 4–5 Minuten goldbraun braten.", "timer_min": 8 },
+        { "text": "Parallel den Rotkohl in einem kleinen Topf bei niedriger Hitze 5 Minuten erwärmen.", "timer_min": 5 },
+        "Frikadeller herausnehmen und warm halten. Bratensatz mit Brühe ablöschen, Stärke mit 1 EL Wasser anrühren, einrühren und kurz aufkochen lassen. Mit Salz und Pfeffer abschmecken.",
+        "Kartoffeln abgießen und mit Frikadeller, Rotkohl und Sauce anrichten, mit gehackter Petersilie bestreuen."
+      ],
+      "tags": ["vegan-möglich", "Wohlfühlessen"],
+      "ablauf": [
+        "Kartoffeln aufsetzen, 18–20 min kochen",
+        "Währenddessen Hackmasse kneten, Frikadeller formen",
+        "Frikadeller braten, parallel Rotkohl erwärmen",
+        "Sauce im Bratensatz anrühren",
+        "Kartoffeln abgießen, alles anrichten"
+      ],
+      "utensilien": ["Mittlerer Topf (Kartoffeln)", "Kleiner Topf (Rotkohl)", "Große Pfanne (ca. 28 cm)", "Schüssel", "Sieb", "Schneidebrett und Messer"],
+      "vorab": ["Wasser für die Kartoffeln aufsetzen"]
+    }
+  ]
+}

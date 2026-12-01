@@ -1,0 +1,91 @@
+{
+  "datum": "2026-12-01",
+  "rezepte": [
+    {
+      "name": "Ričet – slowenischer Graupeneintopf mit Bohnen",
+      "beschreibung": "Ein sämiger, wärmender Eintopf aus Perlgraupen, roten Bohnen und Wurzelgemüse. Räuchertofu bringt das typische rauchige Aroma, ein Löffel Schmand macht ihn rund.",
+      "kueche": "slowenisch",
+      "typ": "Eintopf",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 40,
+      "portionen": 2,
+      "zutaten": [
+        "120 g Perlgraupen",
+        "1 Dose Kidneybohnen (400 g, abgetropft)",
+        "150 g Räuchertofu",
+        "1 Zwiebel",
+        "2 Möhren",
+        "100 g Knollensellerie",
+        "1 Stück festkochende Kartoffel (mittelgroß)",
+        "2 Zehen Knoblauch",
+        "2 EL Rapsöl",
+        "1 EL Tomatenmark",
+        "1 TL edelsüßes Paprikapulver",
+        "1 l Gemüsebrühe",
+        "2 Blatt Lorbeer",
+        "1 TL getrockneter Majoran",
+        "1 EL Weißweinessig",
+        "½ Bund glatte Petersilie",
+        "2 EL Schmand zum Servieren",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Graupen in einem Sieb kalt abspülen. Zwiebel und Knoblauch fein hacken, Möhren, Sellerie, Kartoffel und Räuchertofu in ca. 1 cm große Würfel schneiden.",
+        "Öl in einem großen Topf erhitzen, Räuchertofu darin 3 Minuten kräftig anbraten, dann Zwiebel, Knoblauch, Möhren und Sellerie 3 Minuten mitdünsten.",
+        "Tomatenmark und Paprikapulver einrühren und kurz anschwitzen, dann Graupen, Kartoffel, Brühe, Lorbeer und Majoran zugeben und aufkochen.",
+        { "text": "Zugedeckt bei kleiner Hitze 35–40 Minuten köcheln lassen, gelegentlich umrühren; bei Bedarf etwas Wasser nachgießen.", "timer_min": 35 },
+        { "text": "Bohnen abspülen, unterrühren und 5 Minuten mitziehen lassen.", "timer_min": 5 },
+        "Lorbeer entfernen, mit Essig, Salz und Pfeffer abschmecken. Petersilie hacken und mit je einem Klecks Schmand auf dem Eintopf servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen", "meal-prep"],
+      "ablauf": [
+        "Gemüse und Räuchertofu würfeln",
+        "Tofu und Gemüse anbraten, Brühe angießen",
+        "35–40 min köcheln – Zeit für den Abwasch",
+        "Bohnen zugeben, abschmecken, servieren"
+      ],
+      "utensilien": ["Großer Topf (ca. 3 l) mit Deckel", "Sieb", "Schneidebrett", "Kochlöffel"],
+      "vorab": []
+    },
+    {
+      "name": "Bubble and Squeak mit Wirsing, Pastinake und Spiegelei",
+      "beschreibung": "Der britische Pfannenklassiker: Kartoffel-Pastinaken-Stampf mit angebratenem Wirsing, als goldbraune Küchlein knusprig gebraten. Mit Spiegelei und scharfem Senf ein herrlich einfaches Winteressen.",
+      "kueche": "britisch",
+      "typ": "Pfannengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 20,
+      "portionen": 2,
+      "zutaten": [
+        "500 g mehligkochende Kartoffeln",
+        "1 Stück Pastinake (ca. 200 g)",
+        "250 g Wirsing (ca. ¼ Kopf)",
+        "1 Zwiebel",
+        "2 EL Butter",
+        "2 EL Rapsöl",
+        "50 g geriebener Cheddar (oder Bergkäse)",
+        "1 Prise Muskatnuss",
+        "4 Eier",
+        "2 TL scharfer Senf zum Servieren",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Kartoffeln und Pastinake schälen, in grobe Stücke schneiden und in Salzwasser aufsetzen.",
+        { "text": "Kartoffeln und Pastinake 18–20 Minuten weich kochen. Währenddessen Wirsing in feine Streifen und Zwiebel in Würfel schneiden.", "timer_min": 18 },
+        { "text": "1 EL Butter in einer großen Pfanne schmelzen, Zwiebel und Wirsing darin 5 Minuten anbraten, salzen.", "timer_min": 5 },
+        "Kartoffeln und Pastinake abgießen, kurz ausdampfen lassen und grob zerstampfen. Wirsing, Käse, Muskat, Salz und Pfeffer untermischen und zu 4 flachen Küchlein formen.",
+        { "text": "Öl und restliche Butter in der Pfanne erhitzen, Küchlein bei mittlerer Hitze pro Seite 4–5 Minuten goldbraun und knusprig braten.", "timer_min": 4 },
+        { "text": "Küchlein warm halten, in derselben Pfanne die Eier als Spiegeleier 3–4 Minuten braten.", "timer_min": 3 },
+        "Bubble and Squeak mit je zwei Spiegeleiern und Senf servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Kartoffeln und Pastinake aufsetzen",
+        "20 min kochen – währenddessen Wirsing schneiden, anbraten",
+        "Stampfen, mischen, Küchlein formen",
+        "Küchlein knusprig braten, dann Spiegeleier"
+      ],
+      "utensilien": ["Mittelgroßer Topf", "Große beschichtete Pfanne (ca. 28 cm)", "Kartoffelstampfer", "Reibe", "Sieb"],
+      "vorab": ["Wasser für die Kartoffeln aufsetzen"]
+    }
+  ]
+}

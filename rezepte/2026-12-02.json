@@ -1,0 +1,90 @@
+{
+  "datum": "2026-12-02",
+  "rezepte": [
+    {
+      "name": "Wiener Kürbisgulasch mit Sauerrahm",
+      "beschreibung": "Ein samtiges Gulasch aus Hokkaido mit Paprika, Kümmel und Majoran, wie man es in Wiener Beisln kennt. Ein Klecks Sauerrahm und frisches Bauernbrot dazu, und der Dezemberabend ist gerettet.",
+      "kueche": "österreichisch",
+      "typ": "Eintopf",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 25,
+      "portionen": 2,
+      "zutaten": [
+        "1 Stück Hokkaido-Kürbis (ca. 700 g)",
+        "2 Zwiebeln",
+        "1 Zehe Knoblauch",
+        "2 EL Rapsöl",
+        "1 EL Tomatenmark",
+        "1 EL Paprikapulver edelsüß",
+        "½ TL Kümmel (gemahlen)",
+        "1 TL getrockneter Majoran",
+        "1 EL Weißweinessig",
+        "400 ml Gemüsebrühe",
+        "1 Becher saure Sahne (200 g)",
+        "½ Bund glatte Petersilie",
+        "4 Scheiben Bauernbrot zum Servieren",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Zwiebeln fein würfeln, Knoblauch hacken. Kürbis waschen, entkernen und mit Schale in 2 cm große Würfel schneiden.",
+        { "text": "Öl in einem Topf erhitzen und die Zwiebeln darin bei mittlerer Hitze 5 Minuten goldgelb braten.", "timer_min": 5 },
+        "Knoblauch und Tomatenmark kurz mitrösten. Topf vom Herd ziehen, Paprikapulver, Kümmel und Majoran einrühren und sofort mit Essig und Brühe ablöschen.",
+        { "text": "Kürbiswürfel zugeben, salzen und zugedeckt bei kleiner Hitze 20–25 Minuten köcheln, bis der Kürbis weich ist.", "timer_min": 20 },
+        "Petersilie hacken. Ein paar Kürbiswürfel am Topfrand zerdrücken, damit das Gulasch sämig wird, mit Salz und Pfeffer abschmecken.",
+        "Gulasch in Teller füllen, mit je einem großen Klecks saurer Sahne und Petersilie anrichten und mit Bauernbrot servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Zwiebeln und Kürbis schneiden",
+        "Zwiebeln anbraten, Gewürze kurz rösten",
+        "20–25 min köcheln – Zeit für den Abwasch",
+        "Andicken, abschmecken, mit Sauerrahm servieren"
+      ],
+      "utensilien": ["Großer Topf mit Deckel (ca. 3 l)", "Großes Messer", "Schneidebrett", "Kochlöffel"],
+      "vorab": []
+    },
+    {
+      "name": "Túrós csusza – ungarische Quarknudeln mit Dill und Möhrenrohkost",
+      "beschreibung": "Breite Nudeln mit goldenen Butterzwiebeln, krümeligem Quark und Schmand – ein ungarischer Hausklassiker, schnell gemacht und herrlich cremig. Die frische Möhren-Apfel-Rohkost sorgt für Biss.",
+      "kueche": "ungarisch",
+      "typ": "Pasta",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 10,
+      "portionen": 2,
+      "zutaten": [
+        "200 g breite Bandnudeln (oder Fleckerl)",
+        "250 g Speisequark (20 % Fett)",
+        "150 g Schmand",
+        "1 Zwiebel",
+        "2 Stück Frühlingszwiebeln",
+        "2 EL Butter",
+        "½ Bund Dill",
+        "2 Möhren",
+        "1 säuerlicher Apfel",
+        "1 EL Zitronensaft",
+        "1 EL Rapsöl",
+        "1 TL Honig",
+        "1 Prise Paprikapulver edelsüß",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Reichlich Salzwasser in einem großen Topf zum Kochen bringen.",
+        "Zwiebel fein würfeln, Frühlingszwiebeln in Ringe schneiden, Dill hacken.",
+        { "text": "Nudeln ins kochende Wasser geben und nach Packungsangabe 8–10 Minuten bissfest garen.", "timer_min": 8 },
+        { "text": "Währenddessen Butter in einer großen Pfanne erhitzen und die Zwiebelwürfel darin 6–8 Minuten goldbraun braten.", "timer_min": 6 },
+        "Möhren und Apfel grob raspeln, mit Zitronensaft, Öl, Honig, Salz und Pfeffer zu einer Rohkost mischen.",
+        "Nudeln abgießen, dabei 3 EL Kochwasser auffangen. Nudeln mit Kochwasser und Frühlingszwiebeln zu den Zwiebeln in die Pfanne geben und durchschwenken, mit Salz und Pfeffer würzen.",
+        "Nudeln auf Teller verteilen, Quark darüberkrümeln, mit Schmand, Dill und einer Prise Paprika toppen und mit der Rohkost servieren."
+      ],
+      "tags": ["vegetarisch", "schnell"],
+      "ablauf": [
+        "Nudelwasser aufsetzen, Zwiebeln und Dill schneiden",
+        "Nudeln kochen, parallel Zwiebeln goldbraun braten",
+        "Währenddessen Möhren-Apfel-Rohkost raspeln",
+        "Alles in der Pfanne mischen, mit Quark toppen"
+      ],
+      "utensilien": ["Großer Topf (ca. 4 l)", "Große Pfanne (28 cm)", "Sieb", "Reibe", "Schüssel für die Rohkost"],
+      "vorab": ["Nudelwasser aufsetzen"]
+    }
+  ]
+}

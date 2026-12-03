@@ -1,0 +1,101 @@
+{
+  "datum": "2026-12-03",
+  "rezepte": [
+    {
+      "name": "Bryndzové halušky – slowakische Kartoffelnocken mit Schafskäse",
+      "beschreibung": "Das slowakische Nationalgericht: kleine, weiche Nocken aus geriebenen rohen Kartoffeln, direkt in einer cremigen Schafskäsesoße gewendet und mit knusprigen Butterzwiebeln gekrönt. Deftig, schnell und herrlich wärmend.",
+      "kueche": "slowakisch",
+      "typ": "Pfannengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 10,
+      "portionen": 2,
+      "zutaten": [
+        "500 g mehligkochende Kartoffeln",
+        "180 g Weizenmehl",
+        "1 Ei",
+        "½ TL Salz",
+        "150 g Feta (Schafskäse)",
+        "100 g Schmand",
+        "2 EL Milch",
+        "1 Zwiebel",
+        "2 EL Butter",
+        "½ Bund Schnittlauch",
+        "Salz, Pfeffer",
+        "Buttermilch oder Kefir zum Servieren"
+      ],
+      "schritte": [
+        "Einen großen Topf mit reichlich Salzwasser aufsetzen und zum Kochen bringen.",
+        "Kartoffeln schälen, fein reiben und in einem Küchentuch kräftig ausdrücken. Mit Mehl, Ei und ½ TL Salz zu einem zähen, klebrigen Teig verrühren.",
+        { "text": "Zwiebel in feine Würfel schneiden und in der Butter bei mittlerer Hitze 8 Minuten goldbraun braten.", "timer_min": 8 },
+        "Feta mit einer Gabel zerdrücken und mit Schmand und Milch zu einer groben Creme verrühren, mit Pfeffer würzen. Schnittlauch in Röllchen schneiden.",
+        { "text": "Den Teig portionsweise durch einen Spätzlehobel ins siedende Wasser drücken. Die Nocken etwa 3 Minuten garen, bis sie oben schwimmen, dann mit der Schaumkelle herausheben.", "timer_min": 3 },
+        "Die heißen Nocken sofort mit der Schafskäsecreme vermengen, auf Teller verteilen, Butterzwiebeln und Schnittlauch darübergeben. Traditionell mit einem Glas Buttermilch oder Kefir servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Salzwasser aufsetzen",
+        "Kartoffeln reiben, Teig rühren",
+        "Zwiebeln braten, währenddessen Käsecreme anrühren",
+        "Nocken portionsweise 3 min garen",
+        "Mit Käsecreme mischen, Zwiebeln darüber"
+      ],
+      "utensilien": [
+        "Großer Topf (ca. 4 l)",
+        "Spätzlehobel",
+        "Feine Reibe",
+        "Sauberes Küchentuch",
+        "Kleine Pfanne",
+        "Schaumkelle",
+        "Zwei Schüsseln"
+      ],
+      "vorab": ["Großen Topf Salzwasser aufsetzen"]
+    },
+    {
+      "name": "Grechka po-kupecheski – Buchweizen-Pfanne mit Hack und Möhren",
+      "beschreibung": "Russischer Alltagsklassiker aus einem Topf: Buchweizen gart nussig in Brühe mit Hack, Möhren und Tomatenmark. Mit einem Klecks Schmand und Dill ein unkompliziertes, sättigendes Winteressen.",
+      "kueche": "russisch",
+      "typ": "Eintopf",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 25,
+      "portionen": 2,
+      "zutaten": [
+        "150 g Buchweizen",
+        "250 g veganes Hack (oder Rinderhack)",
+        "1 Zwiebel",
+        "2 Möhren",
+        "1 Zehe Knoblauch",
+        "2 EL Rapsöl",
+        "1 EL Tomatenmark",
+        "½ TL Paprikapulver edelsüß",
+        "350 ml Gemüsebrühe",
+        "1 Lorbeerblatt",
+        "½ Bund Dill",
+        "Salz, Pfeffer",
+        "Schmand und saure Gurken zum Servieren"
+      ],
+      "schritte": [
+        "Buchweizen in einem Sieb kalt abspülen und abtropfen lassen. Zwiebel würfeln, Möhren grob raspeln, Knoblauch fein hacken.",
+        { "text": "Öl in einer tiefen Pfanne mit Deckel erhitzen und das Hack darin bei starker Hitze 5 Minuten krümelig braun anbraten.", "timer_min": 5 },
+        { "text": "Zwiebel, Möhren und Knoblauch zugeben und 4 Minuten mitbraten, bis das Gemüse weich wird. Tomatenmark und Paprikapulver unterrühren und kurz anrösten.", "timer_min": 4 },
+        { "text": "Buchweizen, Gemüsebrühe und Lorbeerblatt zugeben, salzen und pfeffern. Aufkochen, dann zugedeckt bei kleiner Hitze 18–20 Minuten garen, bis die Flüssigkeit aufgesogen ist.", "timer_min": 18 },
+        { "text": "Vom Herd nehmen und zugedeckt 5 Minuten ruhen lassen. Währenddessen Dill hacken.", "timer_min": 5 },
+        "Lorbeerblatt entfernen, abschmecken und mit Dill bestreut servieren, dazu Schmand und saure Gurken."
+      ],
+      "tags": ["vegan-möglich", "meal-prep"],
+      "ablauf": [
+        "Buchweizen spülen, Gemüse schneiden",
+        "Hack anbraten, Gemüse mitbraten",
+        "Buchweizen und Brühe zugeben",
+        "20 min köcheln – Zeit für den Abwasch",
+        "5 min ruhen, mit Dill servieren"
+      ],
+      "utensilien": [
+        "Tiefe Pfanne oder Schmortopf mit Deckel (ca. 28 cm)",
+        "Feines Sieb",
+        "Grobe Reibe",
+        "Messbecher"
+      ],
+      "vorab": ["Gemüsebrühe bereitstellen (350 ml)"]
+    }
+  ]
+}

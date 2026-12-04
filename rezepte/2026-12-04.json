@@ -1,0 +1,91 @@
+{
+  "datum": "2026-12-04",
+  "rezepte": [
+    {
+      "name": "Fakes – griechische Linsensuppe mit Feta",
+      "beschreibung": "Herzhafte Linsensuppe mit Tomate, Lorbeer und Oregano, zum Schluss mit einem Schuss Rotweinessig aufgefrischt. Mit zerbröseltem Feta und Brot ein wärmendes Winteressen.",
+      "kueche": "griechisch",
+      "typ": "Suppe",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 35,
+      "portionen": 2,
+      "zutaten": [
+        "200 g braune Tellerlinsen (trocken)",
+        "1 Zwiebel",
+        "1 Möhre",
+        "2 Zehen Knoblauch",
+        "3 EL Olivenöl",
+        "1 EL Tomatenmark",
+        "1 Dose gehackte Tomaten (400 g)",
+        "800 ml Gemüsebrühe",
+        "2 Blatt Lorbeer",
+        "1 TL getrockneter Oregano",
+        "1–2 EL Rotweinessig",
+        "100 g Feta",
+        "Salz, Pfeffer",
+        "Brot zum Servieren"
+      ],
+      "schritte": [
+        "Linsen in einem Sieb abspülen. Zwiebel und Möhre fein würfeln, Knoblauch hacken.",
+        { "text": "Olivenöl im Topf erhitzen, Zwiebel und Möhre darin 4–5 Minuten glasig dünsten, Knoblauch und Tomatenmark kurz mitrösten.", "timer_min": 4 },
+        "Linsen, gehackte Tomaten, Brühe, Lorbeer und Oregano zugeben und aufkochen.",
+        { "text": "Suppe zugedeckt bei kleiner Hitze 30–35 Minuten köcheln, bis die Linsen weich sind; gelegentlich umrühren und bei Bedarf etwas Wasser nachgießen.", "timer_min": 30 },
+        "Lorbeer entfernen, Suppe mit Rotweinessig, Salz und Pfeffer abschmecken.",
+        "In Teller füllen, Feta darüberbröseln, mit etwas Olivenöl beträufeln und mit Brot servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen", "meal-prep"],
+      "ablauf": [
+        "Linsen spülen, Gemüse würfeln",
+        "Gemüse andünsten, Tomatenmark rösten",
+        "Alles aufgießen und aufkochen",
+        "30–35 min köcheln – Zeit für den Abwasch",
+        "Mit Essig abschmecken, Feta drüber"
+      ],
+      "utensilien": ["Großer Topf mit Deckel (ca. 3 l)", "Sieb", "Schneidebrett und Messer", "Kochlöffel"],
+      "vorab": []
+    },
+    {
+      "name": "Ervilhas com ovos – portugiesischer Erbsentopf mit pochierten Eiern",
+      "beschreibung": "Ein portugiesischer Hausmannsklassiker: süße Erbsen in würziger Tomaten-Paprika-Sauce, in der die Eier sanft gegart werden. Räuchertofu ersetzt die übliche Chouriço und bringt die rauchige Note.",
+      "kueche": "portugiesisch",
+      "typ": "Pfannengericht",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 20,
+      "portionen": 2,
+      "zutaten": [
+        "400 g TK-Erbsen",
+        "150 g Räuchertofu",
+        "1 Zwiebel",
+        "2 Zehen Knoblauch",
+        "2 EL Olivenöl",
+        "1 TL edelsüßes Paprikapulver",
+        "½ TL geräuchertes Paprikapulver",
+        "1 Dose gehackte Tomaten (400 g)",
+        "100 ml Gemüsebrühe",
+        "1 Blatt Lorbeer",
+        "4 Eier",
+        "½ Bund glatte Petersilie",
+        "Salz, Pfeffer",
+        "Bauernbrot zum Servieren"
+      ],
+      "schritte": [
+        "Zwiebel fein würfeln, Knoblauch hacken, Räuchertofu in kleine Würfel schneiden.",
+        { "text": "Olivenöl in einer tiefen Pfanne erhitzen, Tofu darin 4–5 Minuten knusprig braten, Zwiebel und Knoblauch zugeben und 3 Minuten mitdünsten.", "timer_min": 4 },
+        "Beide Paprikapulver kurz mitrösten, dann Tomaten, Brühe und Lorbeer zugeben, salzen und pfeffern.",
+        { "text": "Erbsen unterrühren und alles offen 10 Minuten köcheln lassen, bis die Sauce etwas eindickt.", "timer_min": 10 },
+        { "text": "Mit einem Löffel 4 Mulden formen, je ein Ei hineinschlagen und zugedeckt bei kleiner Hitze 6–8 Minuten stocken lassen, bis das Eiweiß fest ist.", "timer_min": 6 },
+        "Petersilie hacken, darüberstreuen und direkt aus der Pfanne mit Brot servieren."
+      ],
+      "tags": ["vegetarisch", "schnell"],
+      "ablauf": [
+        "Zwiebel, Knoblauch und Tofu schneiden",
+        "Tofu anbraten, Zwiebel mitdünsten",
+        "Tomaten und Erbsen 10 min köcheln",
+        "Eier hineinschlagen, 6–8 min stocken",
+        "Petersilie hacken, Brot schneiden"
+      ],
+      "utensilien": ["Tiefe Pfanne mit Deckel (ca. 28 cm)", "Schneidebrett und Messer", "Kochlöffel"],
+      "vorab": []
+    }
+  ]
+}

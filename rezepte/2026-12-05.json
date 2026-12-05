@@ -1,0 +1,95 @@
+{
+  "datum": "2026-12-05",
+  "rezepte": [
+    {
+      "name": "Raggmunk – schwedische Kartoffelpuffer mit Preiselbeeren und Gurkensalat",
+      "beschreibung": "Hauchdünne, knusprige Puffer aus rohen Kartoffeln in einem Pfannkuchenteig, dazu säuerlich-süßer Dill-Gurkensalat und Preiselbeeren – schwedisches Winteressen pur.",
+      "kueche": "schwedisch",
+      "typ": "Pfannengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 15,
+      "portionen": 2,
+      "zutaten": [
+        "1 Stück Salatgurke",
+        "2 EL Weißweinessig",
+        "1 EL Zucker",
+        "2 EL Wasser",
+        "½ Bund Dill",
+        "60 g Weizenmehl",
+        "250 ml Milch",
+        "1 Ei",
+        "½ TL Salz",
+        "600 g mehligkochende Kartoffeln",
+        "2 EL Butter",
+        "2 EL Rapsöl",
+        "4 EL Preiselbeeren (Glas)",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Ofen auf 80 °C vorheizen (zum Warmhalten). Gurke in dünne Scheiben hobeln, mit Essig, Zucker, Wasser, etwas Salz und gehacktem Dill mischen.",
+        { "text": "Gurkensalat mindestens 15 Minuten ziehen lassen, währenddessen weiterarbeiten.", "timer_min": 15 },
+        "Mehl mit der Hälfte der Milch glatt rühren, dann restliche Milch, Ei und ½ TL Salz unterrühren.",
+        "Kartoffeln schälen, fein reiben und sofort unter den Teig mischen, damit sie nicht braun werden.",
+        { "text": "Je 1 TL Butter und Öl in einer Pfanne erhitzen, je 2–3 EL Teig dünn verstreichen und pro Seite 3–4 Minuten goldbraun und knusprig braten.", "timer_min": 3 },
+        "Fertige Puffer im Ofen warm halten und den restlichen Teig ebenso ausbacken.",
+        "Raggmunk mit Preiselbeeren und Gurkensalat servieren, mit Pfeffer bestreuen."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Ofen an, Gurkensalat anmachen",
+        "Salat 15 min ziehen lassen, währenddessen Teig rühren",
+        "Kartoffeln reiben und unterheben",
+        "Puffer portionsweise ausbacken, warm halten",
+        "Mit Preiselbeeren und Gurkensalat servieren"
+      ],
+      "utensilien": ["Große beschichtete Pfanne", "Reibe (fein)", "Gemüsehobel", "Rührschüssel", "Schneebesen", "Backblech oder Teller für den Ofen"],
+      "vorab": ["Ofen auf 80 °C vorheizen (zum Warmhalten)"]
+    },
+    {
+      "name": "Ukrainischer Borschtsch mit Schmand und Dill",
+      "beschreibung": "Tiefroter, wärmender Rote-Bete-Eintopf mit Weißkohl und Kartoffeln, säuerlich abgeschmeckt und mit einem Klecks Schmand – perfekt für kalte Dezemberabende.",
+      "kueche": "ukrainisch",
+      "typ": "Eintopf",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 30,
+      "portionen": 2,
+      "zutaten": [
+        "2 Knollen Rote Bete (roh, ca. 300 g)",
+        "1 Zwiebel",
+        "1 Möhre",
+        "2 Stück festkochende Kartoffeln (ca. 250 g)",
+        "150 g Weißkohl",
+        "2 EL Rapsöl",
+        "1 EL Tomatenmark",
+        "1 TL Zucker",
+        "2 EL Rotweinessig",
+        "1 l Gemüsebrühe",
+        "2 Lorbeerblätter",
+        "1 Zehe Knoblauch",
+        "½ Bund Dill",
+        "100 g Schmand",
+        "Salz, Pfeffer",
+        "Roggenbrot zum Servieren"
+      ],
+      "schritte": [
+        "Zwiebel würfeln, Möhre und Rote Bete schälen und grob raspeln (am besten mit Handschuhen). Kartoffeln schälen und würfeln, Weißkohl in feine Streifen schneiden.",
+        { "text": "Öl in einem großen Topf erhitzen, Zwiebel, Möhre und Rote Bete darin 5 Minuten andünsten.", "timer_min": 5 },
+        "Tomatenmark, Zucker und 1 EL Essig zugeben und 1 Minute mitrösten.",
+        "Brühe und Lorbeerblätter zugeben, aufkochen, dann Kartoffeln und Weißkohl hineingeben.",
+        { "text": "Zugedeckt bei mittlerer Hitze 20–25 Minuten köcheln, bis die Kartoffeln weich sind.", "timer_min": 20 },
+        { "text": "Knoblauch fein hineinreiben, mit Salz, Pfeffer und restlichem Essig abschmecken, vom Herd nehmen und 5 Minuten ziehen lassen.", "timer_min": 5 },
+        "Lorbeer entfernen, Borschtsch mit Schmand und gehacktem Dill servieren, dazu Roggenbrot."
+      ],
+      "tags": ["vegetarisch", "meal-prep", "Wohlfühlessen"],
+      "ablauf": [
+        "Gemüse schälen, raspeln und schneiden",
+        "Rote Bete und Möhre andünsten",
+        "Brühe, Kartoffeln und Kohl dazu",
+        "20 min köcheln – Zeit für den Abwasch",
+        "Abschmecken, ziehen lassen, mit Schmand servieren"
+      ],
+      "utensilien": ["Großer Topf (ca. 3 l) mit Deckel", "Grobe Reibe", "Einweghandschuhe", "Schneidebrett", "Kochlöffel"],
+      "vorab": []
+    }
+  ]
+}

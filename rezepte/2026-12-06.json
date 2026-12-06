@@ -1,0 +1,89 @@
+{
+  "datum": "2026-12-06",
+  "rezepte": [
+    {
+      "name": "Zupa pomidorowa – polnische Tomatensuppe mit Reis",
+      "beschreibung": "Der polnische Sonntagsklassiker: samtige Tomatensuppe mit Wurzelgemüse und Reis, zum Schluss mit Schmand verfeinert und mit frischem Dill bestreut. Wärmt von innen an kalten Dezembertagen.",
+      "kueche": "polnisch",
+      "typ": "Suppe",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 30,
+      "portionen": 2,
+      "zutaten": [
+        "1 Zwiebel",
+        "2 Möhren",
+        "100 g Knollensellerie",
+        "1 EL Butter",
+        "1 EL Tomatenmark",
+        "500 ml passierte Tomaten",
+        "750 ml Gemüsebrühe",
+        "1 Lorbeerblatt",
+        "2 Pimentkörner",
+        "1 TL Zucker",
+        "100 g Langkornreis",
+        "100 g Schmand",
+        "½ Bund Dill",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Zwiebel, Möhren und Sellerie schälen; Zwiebel fein würfeln, Möhren und Sellerie grob raspeln.",
+        { "text": "Butter in einem großen Topf erhitzen, das Gemüse darin 5 Minuten andünsten, dann das Tomatenmark 1 Minute mitrösten.", "timer_min": 5 },
+        { "text": "Passierte Tomaten, Brühe, Lorbeerblatt, Piment und Zucker zugeben, aufkochen und 15 Minuten leise köcheln lassen.", "timer_min": 15 },
+        { "text": "Reis in einem Sieb abspülen, in die Suppe geben und 15 Minuten weiterköcheln, bis er gar ist; gelegentlich umrühren.", "timer_min": 15 },
+        "Lorbeerblatt und Piment herausfischen. Schmand mit 3 EL heißer Suppe glatt rühren und unter die Suppe ziehen, nicht mehr kochen lassen. Mit Salz und Pfeffer abschmecken.",
+        "Dill fein hacken und die Suppe damit bestreut servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Gemüse schälen, würfeln und raspeln",
+        "Gemüse andünsten, Tomaten und Brühe zugeben",
+        "15 min köcheln – Zeit für den Abwasch",
+        "Reis zugeben, weitere 15 min köcheln",
+        "Mit Schmand verfeinern, Dill drüber"
+      ],
+      "utensilien": ["Großer Topf (ca. 3 l)", "Reibe", "Sieb", "Schneidebrett und Messer", "Kochlöffel"],
+      "vorab": []
+    },
+    {
+      "name": "Geschmälzte Maultaschen mit Ei und Feldsalat",
+      "beschreibung": "Schwäbisches Feierabendessen: vegetarische Maultaschen in Streifen mit Zwiebeln knusprig gebraten und mit Ei gebunden. Dazu ein frischer Feldsalat mit Senf-Vinaigrette.",
+      "kueche": "schwäbisch",
+      "typ": "Pfannengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 0,
+      "portionen": 2,
+      "zutaten": [
+        "360 g vegetarische Maultaschen (Kühlregal, 1 Packung)",
+        "2 Zwiebeln",
+        "1 EL Butter",
+        "3 EL Rapsöl",
+        "3 Eier",
+        "2 EL Milch",
+        "½ Bund Schnittlauch",
+        "100 g Feldsalat",
+        "1 TL mittelscharfer Senf",
+        "1 EL Weißweinessig",
+        "1 Prise Zucker",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Feldsalat waschen und trocken schleudern. Senf, Essig, 2 EL Rapsöl, Zucker, Salz und Pfeffer zu einem Dressing verrühren.",
+        "Zwiebeln in Halbringe schneiden, Maultaschen quer in ca. 1,5 cm breite Streifen schneiden.",
+        { "text": "Butter und 1 EL Rapsöl in einer großen Pfanne erhitzen, die Zwiebeln darin 5 Minuten goldbraun braten.", "timer_min": 5 },
+        { "text": "Maultaschenstreifen zugeben und unter gelegentlichem Wenden 6–8 Minuten rundum knusprig braten.", "timer_min": 6 },
+        "Eier mit Milch, Salz und Pfeffer verquirlen, über die Maultaschen gießen und bei mittlerer Hitze 2 Minuten stocken lassen, dabei vorsichtig wenden.",
+        "Schnittlauch in Röllchen schneiden und darüberstreuen. Feldsalat mit dem Dressing mischen und dazu servieren."
+      ],
+      "tags": ["vegetarisch", "schnell"],
+      "ablauf": [
+        "Salat waschen, Dressing anrühren",
+        "Zwiebeln und Maultaschen schneiden",
+        "Zwiebeln anbraten, Maultaschen knusprig braten",
+        "Eier drübergießen und stocken lassen",
+        "Schnittlauch drüber, mit Salat servieren"
+      ],
+      "utensilien": ["Große Pfanne (ca. 28 cm)", "Salatschleuder", "Salatschüssel", "Kleine Schüssel zum Verquirlen", "Schneebesen oder Gabel", "Pfannenwender"],
+      "vorab": []
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "datum": "2026-12-07",
+  "rezepte": [
+    {
+      "name": "Pasta e ceci – römischer Nudeltopf mit Kichererbsen",
+      "beschreibung": "Sämiger Nudeltopf mit Kichererbsen, Rosmarin und Parmesan. Ein Teil der Kichererbsen wird püriert und macht alles cremig, ganz ohne Sahne.",
+      "kueche": "italienisch",
+      "typ": "Eintopf",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 25,
+      "portionen": 2,
+      "zutaten": [
+        "1 Dose Kichererbsen (400 g, abgetropft und abgespült)",
+        "150 g kurze Nudeln (Ditalini oder Mini-Hörnchen)",
+        "1 Zwiebel",
+        "1 Möhre",
+        "1 Stange Staudensellerie",
+        "2 Zehen Knoblauch",
+        "1 Zweig Rosmarin",
+        "3 EL Olivenöl",
+        "2 EL Tomatenmark",
+        "½ TL Chiliflocken",
+        "800 ml Gemüsebrühe",
+        "40 g Parmesan (oder vegetarischer Hartkäse), gerieben",
+        "1 EL Olivenöl zum Servieren",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Zwiebel, Möhre und Staudensellerie fein würfeln, Knoblauch fein hacken.",
+        { "text": "Olivenöl in einem großen Topf erhitzen, Gemüsewürfel mit dem Rosmarinzweig 5 Minuten bei mittlerer Hitze anschwitzen.", "timer_min": 5 },
+        { "text": "Knoblauch, Tomatenmark und Chiliflocken 1 Minute mitrösten. Kichererbsen und Brühe zugeben, aufkochen und 10 Minuten köcheln lassen.", "timer_min": 10 },
+        "Rosmarinzweig herausnehmen. Etwa ein Drittel der Kichererbsen im Topf mit dem Pürierstab grob pürieren.",
+        { "text": "Nudeln direkt in den Topf geben und 10–12 Minuten unter gelegentlichem Rühren bissfest garen. Wird es zu dick, etwas Wasser nachgießen.", "timer_min": 10 },
+        "Mit Salz und Pfeffer abschmecken, in tiefe Teller füllen, mit Parmesan bestreuen und mit Olivenöl beträufeln."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Brühe ansetzen, Gemüse fein würfeln",
+        "Gemüse mit Rosmarin 5 min anschwitzen",
+        "10 min köcheln – Zeit, Parmesan zu reiben",
+        "Teil pürieren, Nudeln direkt einrühren",
+        "10–12 min garen, ab und zu rühren"
+      ],
+      "utensilien": ["Großer Topf (ca. 3 l)", "Pürierstab", "Reibe", "Schneidebrett und Messer", "Kochlöffel"],
+      "vorab": ["800 ml Gemüsebrühe ansetzen"]
+    },
+    {
+      "name": "Kiselo zele s oriz – bulgarischer Sauerkraut-Reis aus dem Ofen",
+      "beschreibung": "Ein bulgarischer Winterklassiker: Sauerkraut und Reis mit Paprika und Bohnenkraut, im Ofen gebacken, bis die Oberfläche leicht knusprig ist. Dazu kühler Joghurt und Schafskäse.",
+      "kueche": "bulgarisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 40,
+      "portionen": 2,
+      "zutaten": [
+        "500 g Sauerkraut (Beutel oder Glas)",
+        "150 g Rundkornreis (Milch- oder Risottoreis)",
+        "1 große Zwiebel",
+        "1 Möhre",
+        "3 EL Sonnenblumenöl",
+        "1 EL edelsüßes Paprikapulver",
+        "½ TL scharfes Paprikapulver",
+        "1 TL getrocknetes Bohnenkraut (oder Thymian)",
+        "450 ml heiße Gemüsebrühe",
+        "100 g Feta (Schafskäse)",
+        "150 g Naturjoghurt zum Servieren",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Zwiebel würfeln, Möhre grob raspeln.",
+        "Sauerkraut in einem Sieb abtropfen lassen, leicht ausdrücken und grob durchhacken. Ist es sehr sauer, kurz kalt abspülen.",
+        { "text": "Öl in einer ofenfesten Pfanne erhitzen, Zwiebel und Möhre 5 Minuten anbraten.", "timer_min": 5 },
+        { "text": "Sauerkraut zugeben und 3 Minuten mitbraten. Paprikapulver, Bohnenkraut und Reis einrühren und 1 Minute anrösten.", "timer_min": 3 },
+        "Mit der heißen Brühe aufgießen, pfeffern und nur vorsichtig salzen (das Sauerkraut ist schon salzig). Glatt streichen; ist die Pfanne nicht ofenfest, alles in eine Auflaufform umfüllen.",
+        { "text": "Im Ofen 35–40 Minuten backen, bis der Reis gar ist und die Oberfläche leicht knusprig wird.", "timer_min": 35 },
+        "Feta darüberbröseln und mit einem Klecks Joghurt servieren."
+      ],
+      "tags": ["vegetarisch", "meal-prep"],
+      "ablauf": [
+        "Ofen vorheizen, Brühe heiß machen",
+        "Zwiebel, Möhre und Sauerkraut vorbereiten",
+        "Anbraten, Reis und Gewürze einrühren",
+        "Aufgießen, ab in den Ofen",
+        "35–40 min backen – Zeit für den Abwasch"
+      ],
+      "utensilien": ["Ofenfeste Pfanne (ca. 28 cm) oder Auflaufform (ca. 20 × 30 cm)", "Sieb", "Reibe", "Schneidebrett und Messer"],
+      "vorab": ["Ofen auf 200 °C vorheizen", "450 ml Gemüsebrühe heiß machen"]
+    }
+  ]
+}

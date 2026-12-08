@@ -1,0 +1,89 @@
+{
+  "datum": "2026-12-08",
+  "rezepte": [
+    {
+      "name": "Cartofi franțuzești – rumänischer Kartoffel-Eier-Auflauf",
+      "beschreibung": "Geschichteter Auflauf aus Pellkartoffeln, gekochten Eiern und Schmand mit Dill und Schafskäse, im Ofen goldbraun überbacken. Dazu knackige Gewürzgurken, wie in Rumänien üblich.",
+      "kueche": "rumänisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 50,
+      "portionen": 2,
+      "zutaten": [
+        "700 g festkochende Kartoffeln",
+        "4 Eier",
+        "200 g Schmand",
+        "100 ml Milch",
+        "1 Zehe Knoblauch",
+        "1 TL Paprikapulver edelsüß",
+        "½ Bund Dill",
+        "100 g Feta (Schafskäse)",
+        "60 g Gouda, gerieben",
+        "1 EL Butter für die Form",
+        "4 Stück Gewürzgurken zum Servieren",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        { "text": "Kartoffeln mit Schale in einem großen Topf mit Wasser bedecken, salzen und zugedeckt 20 Minuten garen. Nach 10 Minuten die Eier vorsichtig dazulegen und mitkochen.", "timer_min": 20 },
+        "Währenddessen Ofen auf 200 °C Ober-/Unterhitze vorheizen und die Auflaufform buttern. Schmand mit Milch, gepresstem Knoblauch, Paprikapulver, Salz und Pfeffer verrühren. Dill hacken und unterrühren, Feta zerbröseln.",
+        "Kartoffeln und Eier abgießen und kalt abschrecken. Kartoffeln pellen und in 5 mm dicke Scheiben schneiden, Eier schälen und in Scheiben schneiden.",
+        "Die Hälfte der Kartoffeln in die Form schichten, salzen, mit Eierscheiben und Feta belegen und die Hälfte der Schmandsauce darübergeben. Restliche Kartoffeln darauf verteilen, mit der übrigen Sauce bedecken und mit Gouda bestreuen.",
+        { "text": "Auflauf 25–30 Minuten backen, bis die Oberfläche goldbraun ist.", "timer_min": 25 },
+        { "text": "5 Minuten ruhen lassen, dann mit den Gewürzgurken servieren.", "timer_min": 5 }
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Kartoffeln aufsetzen, Eier später dazu",
+        "20 min kochen – Ofen an, Sauce rühren",
+        "Pellen, schälen, in Scheiben schneiden",
+        "Schichten und mit Käse bestreuen",
+        "25–30 min backen – Zeit zum Aufräumen"
+      ],
+      "utensilien": ["Großer Topf mit Deckel", "Auflaufform (ca. 20 × 30 cm)", "Schüssel für die Sauce", "Knoblauchpresse", "Reibe", "Schneidebrett und Messer"],
+      "vorab": ["Wasser für die Kartoffeln aufsetzen"]
+    },
+    {
+      "name": "Pourgouri pilafi – zypriotischer Bulgur-Pilaw mit Halloumi",
+      "beschreibung": "Würziger Tomaten-Bulgur mit angerösteten Fadennudeln und einem Hauch Zimt, wie er auf Zypern auf den Tisch kommt. Obendrauf gebratener Halloumi, dazu kühler Minzjoghurt.",
+      "kueche": "zypriotisch",
+      "typ": "Pfannengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 20,
+      "portionen": 2,
+      "zutaten": [
+        "150 g grober Bulgur",
+        "30 g Fadennudeln (Suppennudeln)",
+        "1 Zwiebel",
+        "3 EL Olivenöl",
+        "1 EL Tomatenmark",
+        "200 g passierte Tomaten",
+        "300 ml Gemüsebrühe",
+        "1 Stück Zimtstange",
+        "1 Packung Halloumi (225 g)",
+        "150 g Naturjoghurt",
+        "1 TL getrocknete Minze",
+        "1 Handvoll Feldsalat",
+        "½ Stück Zitrone",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Zwiebel fein würfeln. 2 EL Olivenöl in einer tiefen Pfanne mit Deckel erhitzen und die Fadennudeln unter Rühren 1–2 Minuten goldbraun rösten.",
+        { "text": "Zwiebel zugeben und 3 Minuten glasig dünsten. Tomatenmark und Bulgur einrühren und 1 Minute mitrösten.", "timer_min": 3 },
+        { "text": "Passierte Tomaten, Brühe, Zimtstange, ½ TL Salz und Pfeffer zugeben, aufkochen und zugedeckt bei kleiner Hitze 15 Minuten quellen lassen, bis die Flüssigkeit aufgesogen ist.", "timer_min": 15 },
+        { "text": "Pfanne vom Herd nehmen, ein sauberes Küchentuch unter den Deckel legen und den Bulgur 5 Minuten ruhen lassen.", "timer_min": 5 },
+        "Währenddessen Joghurt mit Minze und einer Prise Salz verrühren. Feldsalat waschen und mit Zitronensaft und 1 EL Olivenöl anmachen.",
+        { "text": "Halloumi in 1 cm dicke Scheiben schneiden und in einer beschichteten Pfanne ohne Fett je Seite etwa 3 Minuten goldbraun braten.", "timer_min": 3 },
+        "Zimtstange entfernen, Bulgur auflockern und mit Halloumi, Minzjoghurt und Feldsalat servieren."
+      ],
+      "tags": ["vegetarisch", "schnell"],
+      "ablauf": [
+        "Fadennudeln rösten, Zwiebel und Bulgur dazu",
+        "15 min quellen – Joghurt und Salat machen",
+        "5 min ruhen, dabei Halloumi braten",
+        "Auflockern und alles zusammen servieren"
+      ],
+      "utensilien": ["Tiefe Pfanne mit Deckel", "Beschichtete Pfanne", "Sauberes Küchentuch", "Kleine Schüssel", "Salatschüssel", "Schneidebrett und Messer"],
+      "vorab": ["300 ml Gemüsebrühe ansetzen"]
+    }
+  ]
+}

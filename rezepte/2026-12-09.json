@@ -1,0 +1,95 @@
+{
+  "datum": "2026-12-09",
+  "rezepte": [
+    {
+      "name": "Königsberger Klopse mit Kapernsoße und Salzkartoffeln",
+      "beschreibung": "Zarte Klopse in cremig-säuerlicher Kapernsoße – der ostpreußische Klassiker, hier mit veganem Hack und ganz ohne Aufwand.",
+      "kueche": "ostpreußisch",
+      "typ": "Topfgericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 20,
+      "portionen": 2,
+      "zutaten": [
+        "500 g festkochende Kartoffeln",
+        "250 g veganes Hack (oder Rinderhack)",
+        "1 Zwiebel",
+        "1 Ei",
+        "2 EL Semmelbrösel",
+        "1 TL mittelscharfer Senf",
+        "600 ml Gemüsebrühe",
+        "1 Lorbeerblatt",
+        "2 EL Butter",
+        "2 EL Weizenmehl",
+        "100 ml Sahne",
+        "2 EL Kapern (Glas)",
+        "1 EL Zitronensaft",
+        "½ Bund Petersilie",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        { "text": "Kartoffeln schälen, halbieren und in Salzwasser aufsetzen; nach dem Aufkochen 20 Minuten garen.", "timer_min": 20 },
+        "Zwiebel fein würfeln. Hack mit Ei, Semmelbröseln, Senf, der Hälfte der Zwiebel, Salz und Pfeffer verkneten und mit nassen Händen 8 Klopse formen.",
+        { "text": "Brühe mit dem Lorbeerblatt aufkochen, Klopse hineinlegen und bei schwacher Hitze 12 Minuten gar ziehen lassen (nicht sprudelnd kochen).", "timer_min": 12 },
+        "Klopse mit dem Schaumlöffel herausheben und abgedeckt warm halten. Brühe in einen Messbecher gießen, Lorbeer entfernen.",
+        "Butter im Topf schmelzen, restliche Zwiebel 2 Minuten andünsten, Mehl einrühren und kurz anschwitzen.",
+        { "text": "400 ml Brühe nach und nach einrühren, Sahne zugeben und die Soße 5 Minuten sämig köcheln.", "timer_min": 5 },
+        "Kapern und Zitronensaft unterrühren, mit Salz und Pfeffer abschmecken, Klopse 2 Minuten in der Soße erwärmen. Petersilie hacken und mit den Kartoffeln servieren."
+      ],
+      "tags": ["vegan-möglich", "Wohlfühlessen"],
+      "ablauf": [
+        "Kartoffeln aufsetzen – 20 min garen",
+        "Währenddessen Klopse kneten und formen",
+        "Klopse 12 min ziehen lassen – Petersilie hacken",
+        "Mehlschwitze mit Brühe und Sahne",
+        "Kapern rein, Klopse erwärmen, servieren"
+      ],
+      "utensilien": ["2 mittelgroße Töpfe", "Schüssel", "Schaumlöffel", "Messbecher", "Schneebesen", "Sparschäler"],
+      "vorab": ["Gemüsebrühe ansetzen bzw. Wasser für Brühe aufkochen"]
+    },
+    {
+      "name": "Fideuà mit Fenchel, Paprika und Aioli",
+      "beschreibung": "Katalanische Nudelpfanne aus gerösteten Fadennudeln, die in würziger Brühe garen und unter dem Grill knusprig werden – mit schneller Knoblauch-Aioli.",
+      "kueche": "katalanisch",
+      "typ": "Pfannengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 15,
+      "portionen": 2,
+      "zutaten": [
+        "200 g Fadennudeln (Suppennudeln)",
+        "1 Knolle Fenchel (ca. 300 g)",
+        "1 rote Paprika",
+        "1 Zwiebel",
+        "3 Zehen Knoblauch",
+        "4 EL Olivenöl",
+        "2 EL Tomatenmark",
+        "1 TL geräuchertes Paprikapulver",
+        "1 Prise Safran (optional)",
+        "500 ml heiße Gemüsebrühe",
+        "100 g TK-Erbsen",
+        "3 EL Mayonnaise",
+        "½ Stück Zitrone",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Ofengrill auf 230 °C vorheizen. Fenchel, Paprika und Zwiebel klein würfeln, 2 Zehen Knoblauch fein hacken.",
+        { "text": "Fadennudeln in 2 EL Olivenöl in einer ofenfesten Pfanne unter Rühren 3–4 Minuten goldbraun rösten, dann herausnehmen.", "timer_min": 3 },
+        { "text": "Restliches Öl in die Pfanne geben, Zwiebel, Fenchel und Paprika 6 Minuten anbraten.", "timer_min": 6 },
+        "Knoblauch, Tomatenmark und Paprikapulver 1 Minute mitrösten. Nudeln, heiße Brühe, Safran und ½ TL Salz zugeben und einmal glatt verteilen.",
+        { "text": "Offen 8 Minuten köcheln lassen, nicht mehr rühren; nach 6 Minuten die Erbsen darüberstreuen.", "timer_min": 8 },
+        "Währenddessen für die Aioli die restliche Knoblauchzehe pressen und mit Mayonnaise, 1 TL Zitronensaft und etwas Salz verrühren.",
+        { "text": "Pfanne 5 Minuten unter den Grill stellen, bis die Nudelspitzen knusprig hochstehen.", "timer_min": 5 },
+        { "text": "Fideuà 3 Minuten ruhen lassen, pfeffern und mit Zitronenspalten und Aioli servieren.", "timer_min": 3 }
+      ],
+      "tags": ["vegetarisch"],
+      "ablauf": [
+        "Grill vorheizen, Gemüse würfeln",
+        "Nudeln rösten, Gemüse anbraten",
+        "8 min köcheln – währenddessen Aioli rühren",
+        "5 min unter den Grill – kurz aufräumen",
+        "3 min ruhen lassen, servieren"
+      ],
+      "utensilien": ["Große ofenfeste Pfanne (ca. 28 cm)", "Kochlöffel", "Knoblauchpresse", "Kleine Schüssel", "Ofenhandschuhe"],
+      "vorab": ["Ofengrill auf 230 °C vorheizen", "Gemüsebrühe heiß machen"]
+    }
+  ]
+}

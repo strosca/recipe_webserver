@@ -1,0 +1,89 @@
+{
+  "datum": "2026-12-10",
+  "rezepte": [
+    {
+      "name": "Glamorgan-Würstchen mit Rotkohl-Apfel-Rohkost",
+      "beschreibung": "Walisische Käse-Lauch-Würstchen ganz ohne Fleisch: außen knusprig gebraten, innen würzig und weich – dazu eine frische, leicht süße Rotkohl-Rohkost.",
+      "kueche": "walisisch",
+      "typ": "Pfannengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 15,
+      "portionen": 2,
+      "zutaten": [
+        "1 Stange Lauch (nur das Weiße und Hellgrüne)",
+        "1 EL Butter",
+        "150 g würziger Cheddar (oder Bergkäse)",
+        "120 g Paniermehl",
+        "2 Eier",
+        "1 TL mittelscharfer Senf",
+        "½ TL getrockneter Thymian",
+        "½ Bund Petersilie",
+        "3 EL Rapsöl",
+        "250 g Rotkohl (ca. ⅛ Kopf)",
+        "1 säuerlicher Apfel (z. B. Boskop)",
+        "2 EL Apfelessig",
+        "1 TL Honig",
+        "2 EL Walnusskerne",
+        "Salz, Pfeffer",
+        "Bauernbrot zum Servieren"
+      ],
+      "schritte": [
+        { "text": "Lauch längs halbieren, waschen und in feine Streifen schneiden. In der Butter 4 Minuten weich dünsten, dann in eine Schüssel geben und kurz abkühlen lassen.", "timer_min": 4 },
+        "Käse fein reiben, Petersilie hacken. 80 g Paniermehl, Käse, Petersilie, Thymian, Senf, 1 Ei und 1 Eigelb (Eiweiß aufheben) zum Lauch geben, salzen, pfeffern und gut verkneten.",
+        { "text": "Aus der Masse mit feuchten Händen 6 fingerdicke Würstchen formen und 15 Minuten im Kühlschrank fest werden lassen.", "timer_min": 15 },
+        "Währenddessen Rotkohl fein hobeln, Apfel in Stifte schneiden. Mit Essig, Honig, 1 EL Öl, Salz und Pfeffer verkneten, Walnüsse grob hacken und darüberstreuen.",
+        "Restliches Eiweiß in einem tiefen Teller verquirlen, restliches Paniermehl auf einen zweiten Teller geben. Würstchen erst im Eiweiß, dann im Paniermehl wenden.",
+        { "text": "2 EL Öl in der Pfanne erhitzen und die Würstchen bei mittlerer Hitze rundum 8 Minuten goldbraun braten. Mit der Rohkost und Brot servieren.", "timer_min": 8 }
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Lauch dünsten, Käse reiben",
+        "Masse kneten, Würstchen formen",
+        "15 min kühlen – Rotkohl-Rohkost anmachen",
+        "Panieren und 8 min braten"
+      ],
+      "utensilien": ["Beschichtete Pfanne (ca. 28 cm)", "Reibe", "Gemüsehobel", "2 Schüsseln", "2 tiefe Teller", "Pfannenwender"],
+      "vorab": []
+    },
+    {
+      "name": "Caldo verde – portugiesische Grünkohlsuppe",
+      "beschreibung": "Sämige Kartoffelsuppe mit hauchfein geschnittenem Grünkohl, Knoblauch und gutem Olivenöl – Portugals Lieblingssuppe, hier mit Räucherpaprika statt Wurst.",
+      "kueche": "portugiesisch",
+      "typ": "Suppe",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 25,
+      "portionen": 2,
+      "zutaten": [
+        "500 g mehligkochende Kartoffeln",
+        "1 Zwiebel",
+        "2 Zehen Knoblauch",
+        "4 EL Olivenöl",
+        "900 ml Gemüsebrühe",
+        "200 g Grünkohl (frisch, geputzt aus dem Beutel)",
+        "1 TL geräuchertes Paprikapulver",
+        "1 Prise Chiliflocken",
+        "1 EL Zitronensaft",
+        "Salz, Pfeffer",
+        "Weißbrot zum Servieren"
+      ],
+      "schritte": [
+        "Zwiebel und Knoblauch fein würfeln, Kartoffeln schälen und in 2 cm große Würfel schneiden.",
+        { "text": "2 EL Olivenöl im Topf erhitzen, Zwiebel und Knoblauch 3 Minuten glasig dünsten.", "timer_min": 3 },
+        { "text": "Kartoffeln und Brühe zugeben, aufkochen und zugedeckt 18 Minuten weich köcheln.", "timer_min": 18 },
+        "Währenddessen harte Stiele aus dem Grünkohl zupfen und die Blätter in sehr feine Streifen schneiden.",
+        "Suppe mit dem Pürierstab grob pürieren, sodass noch einige Kartoffelstücke bleiben. Mit Salz und Pfeffer abschmecken.",
+        { "text": "Grünkohl einrühren und ohne Deckel 5 Minuten köcheln, bis er weich, aber noch leuchtend grün ist.", "timer_min": 5 },
+        "Restliches Olivenöl mit Räucherpaprika und Chiliflocken verrühren, Suppe mit Zitronensaft abschmecken, in Teller füllen, das Paprikaöl darüberträufeln und mit Brot servieren."
+      ],
+      "tags": ["vegan", "Wohlfühlessen"],
+      "ablauf": [
+        "Zwiebel, Knoblauch, Kartoffeln schneiden",
+        "18 min köcheln – währenddessen Grünkohl schneiden",
+        "Grob pürieren, Grünkohl 5 min mitgaren",
+        "Paprikaöl rühren, servieren"
+      ],
+      "utensilien": ["Großer Topf mit Deckel", "Pürierstab", "Sparschäler", "Kleine Schale"],
+      "vorab": ["Gemüsebrühe ansetzen bzw. Wasser für Brühe aufkochen"]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "datum": "2026-12-11",
+  "rezepte": [
+    {
+      "name": "Sellerieschnitzel mit Joghurt-Remoulade und Petersilienkartoffeln",
+      "beschreibung": "Der Winterklassiker aus der Knolle: zart vorgegarter Sellerie in knuspriger Panade, dazu eine frische Remoulade mit Gewürzgurke und Kapern und kleine Kartoffeln in Petersilienbutter.",
+      "kueche": "deutsch",
+      "typ": "Pfannengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 15,
+      "portionen": 2,
+      "zutaten": [
+        "500 g kleine festkochende Kartoffeln (Drillinge)",
+        "1 Knolle Knollensellerie (ca. 600 g)",
+        "2 EL Weizenmehl",
+        "1 Ei",
+        "60 g Paniermehl",
+        "4 EL Rapsöl",
+        "1 EL Butter",
+        "½ Bund glatte Petersilie",
+        "150 g Naturjoghurt",
+        "2 EL Mayonnaise",
+        "1 Stück Gewürzgurke",
+        "1 TL Kapern",
+        "1 TL mittelscharfer Senf",
+        "1 Stück Zitrone",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        {
+          "text": "Kartoffeln waschen und mit Schale in einem Topf mit Salzwasser 20 Minuten garen.",
+          "timer_min": 20
+        },
+        "Sellerie schälen, halbieren und in 1 cm dicke Scheiben schneiden.",
+        {
+          "text": "Selleriescheiben in einem zweiten Topf in kochendem Salzwasser 8–10 Minuten vorgaren, dann abgießen und mit Küchenpapier trocken tupfen. Währenddessen für die Remoulade Gewürzgurke und Kapern fein hacken und mit Joghurt, Mayonnaise, Senf und 1 EL Zitronensaft verrühren, mit Salz und Pfeffer abschmecken.",
+          "timer_min": 8
+        },
+        "Mehl, verquirltes Ei und Paniermehl in drei tiefe Teller geben. Selleriescheiben salzen, pfeffern und nacheinander in Mehl, Ei und Paniermehl wenden.",
+        {
+          "text": "Öl in einer großen Pfanne erhitzen und die Schnitzel bei mittlerer Hitze pro Seite 3–4 Minuten goldbraun braten, auf Küchenpapier abtropfen lassen.",
+          "timer_min": 3
+        },
+        "Kartoffeln abgießen, Petersilie hacken und die Kartoffeln mit Butter und Petersilie im Topf schwenken.",
+        "Sellerieschnitzel mit Petersilienkartoffeln, Remoulade und Zitronenspalten servieren."
+      ],
+      "tags": [
+        "vegetarisch",
+        "Wohlfühlessen"
+      ],
+      "ablauf": [
+        "Kartoffeln aufsetzen, Sellerie schälen und schneiden",
+        "Sellerie 8 min vorgaren – Remoulade rühren",
+        "Selleriescheiben panieren",
+        "Schnitzel braten, Kartoffeln in Petersilienbutter schwenken"
+      ],
+      "utensilien": [
+        "2 Töpfe (mittel und groß)",
+        "große Pfanne (ca. 28 cm)",
+        "3 tiefe Teller zum Panieren",
+        "Sparschäler und großes Messer",
+        "Küchenpapier"
+      ],
+      "vorab": [
+        "Wasser für Kartoffeln und Sellerie aufsetzen"
+      ]
+    },
+    {
+      "name": "Soufflé au fromage mit Feldsalat",
+      "beschreibung": "Der französische Käseauflauf, der hoch aufgeht und innen cremig bleibt – mit würzigem Comté und einem knackigen Feldsalat mit Senf-Vinaigrette.",
+      "kueche": "französisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 25,
+      "portionen": 2,
+      "zutaten": [
+        "30 g Butter (davon etwas für die Form)",
+        "1 EL Paniermehl",
+        "25 g Weizenmehl",
+        "250 ml Milch",
+        "4 Eier",
+        "100 g Comté oder Bergkäse",
+        "1 Prise Muskatnuss",
+        "2 TL Dijon-Senf",
+        "100 g Feldsalat",
+        "1 Stück Schalotte",
+        "1 EL Weißweinessig",
+        "2 EL Olivenöl",
+        "½ Stück Baguette",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Souffléform dünn buttern und mit Paniermehl ausstreuen. Käse fein reiben.",
+        {
+          "text": "Restliche Butter in einem kleinen Topf schmelzen, Mehl einrühren und kurz anschwitzen. Milch nach und nach mit dem Schneebesen einrühren und unter Rühren 3 Minuten dick einkochen.",
+          "timer_min": 3
+        },
+        "Topf vom Herd nehmen, Käse, 1 TL Senf, Muskat, Salz und Pfeffer einrühren. Eier trennen und die Eigelbe nacheinander unter die Käsesauce rühren.",
+        "Eiweiße mit 1 Prise Salz steif schlagen. Ein Drittel unter die Käsemasse rühren, den Rest vorsichtig unterheben.",
+        {
+          "text": "Masse in die Form füllen, am Rand mit dem Daumen eine Rille ziehen. Ofen auf 190 °C herunterschalten und das Soufflé 25–30 Minuten backen, dabei die Ofentür nicht öffnen.",
+          "timer_min": 25
+        },
+        "Währenddessen Feldsalat waschen und trocken schleudern. Schalotte fein würfeln und mit Essig, 1 TL Senf, Olivenöl, Salz und Pfeffer zu einer Vinaigrette verrühren.",
+        "Salat mit der Vinaigrette mischen und das Soufflé sofort mit Salat und Baguette servieren."
+      ],
+      "tags": [
+        "vegetarisch"
+      ],
+      "ablauf": [
+        "Ofen vorheizen, Form vorbereiten, Käse reiben",
+        "Käsesauce kochen, Eigelbe einrühren",
+        "Eischnee schlagen und unterheben",
+        "25 min backen – Salat und Dressing vorbereiten",
+        "Sofort servieren, bevor es zusammenfällt"
+      ],
+      "utensilien": [
+        "Souffléform oder hohe Auflaufform (ca. 1,2 l, 16–18 cm Ø)",
+        "kleiner Topf",
+        "Schneebesen",
+        "Handrührgerät",
+        "2 Rührschüsseln",
+        "Reibe",
+        "Salatschleuder"
+      ],
+      "vorab": [
+        "Ofen auf 200 °C vorheizen",
+        "Eier 30 min vorher aus dem Kühlschrank nehmen"
+      ]
+    }
+  ]
+}

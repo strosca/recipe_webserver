@@ -1,0 +1,90 @@
+{
+  "datum": "2026-12-12",
+  "rezepte": [
+    {
+      "name": "Groentewaterzooi – Genter Gemüsetopf mit Lauch und Sahne",
+      "beschreibung": "Der flämische Klassiker in der Gemüsevariante: zarter Lauch, Möhren und Sellerie in einer samtigen, mit Eigelb gebundenen Brühe. Wärmt von innen und schmeckt nach Wintersonntag.",
+      "kueche": "belgisch",
+      "typ": "Eintopf",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 20,
+      "portionen": 2,
+      "zutaten": [
+        "2 Stangen Lauch",
+        "3 Stück Möhren",
+        "2 Stangen Staudensellerie",
+        "400 g festkochende Kartoffeln",
+        "1 Stück Zwiebel",
+        "20 g Butter",
+        "800 ml Gemüsebrühe",
+        "2 Zweige Thymian",
+        "1 Stück Lorbeerblatt",
+        "100 ml Sahne",
+        "1 Eigelb",
+        "1 TL Zitronensaft",
+        "½ Bund Petersilie",
+        "2 Scheiben Bauernbrot zum Servieren",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Lauch putzen, gründlich waschen und in feine Ringe schneiden. Möhren und Sellerie in feine Streifen, Zwiebel in Würfel, Kartoffeln geschält in 2 cm große Würfel schneiden.",
+        { "text": "Butter in einem großen Topf schmelzen, Zwiebel, Lauch, Möhren und Sellerie darin 5 Minuten bei mittlerer Hitze andünsten, ohne dass sie Farbe nehmen.", "timer_min": 5 },
+        { "text": "Kartoffeln, Gemüsebrühe, Thymian und Lorbeer zugeben, aufkochen und zugedeckt 20 Minuten leise köcheln lassen, bis die Kartoffeln weich sind.", "timer_min": 20 },
+        "Währenddessen Sahne mit Eigelb verquirlen und die Petersilie fein hacken.",
+        "Topf vom Herd nehmen, Thymianzweige und Lorbeer entfernen. Die Eigelb-Sahne unter Rühren einrühren – nicht mehr kochen lassen, sonst gerinnt das Ei.",
+        "Mit Salz, Pfeffer und Zitronensaft abschmecken, mit Petersilie bestreuen und mit Bauernbrot servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Gemüse und Kartoffeln schneiden",
+        "Gemüse 5 min in Butter andünsten",
+        "20 min köcheln – Sahne-Eigelb vorbereiten",
+        "Vom Herd nehmen, Eigelb-Sahne einrühren",
+        "Abschmecken, Petersilie drüber, servieren"
+      ],
+      "utensilien": ["Großer Topf (ca. 3 l) mit Deckel", "Schneidebrett und Messer", "Schneebesen", "Kleine Schüssel"],
+      "vorab": []
+    },
+    {
+      "name": "Pinaattiohukaiset – finnische Spinatpfannkuchen mit Preiselbeeren",
+      "beschreibung": "Kleine, dünne Pfannkuchen mit viel Spinat im Teig – in Finnland ein Alltagsliebling. Dazu Preiselbeeren und ein Klecks Schmand, fertig ist ein schnelles, grünes Abendessen.",
+      "kueche": "finnisch",
+      "typ": "Pfannengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 15,
+      "portionen": 2,
+      "zutaten": [
+        "150 g TK-Blattspinat",
+        "300 ml Milch",
+        "2 Eier",
+        "125 g Weizenmehl",
+        "½ TL Salz",
+        "1 Prise Muskatnuss",
+        "1 Prise Zucker",
+        "20 g Butter",
+        "4 EL Preiselbeeren (Glas)",
+        "100 g Schmand",
+        "½ Stück Salatgurke",
+        "Pfeffer"
+      ],
+      "schritte": [
+        "Spinat auftauen lassen, kräftig ausdrücken und fein hacken.",
+        "Milch, Eier, Mehl, Salz, Muskat und Zucker zu einem glatten Teig verquirlen, dann den Spinat unterrühren.",
+        { "text": "Teig 15 Minuten quellen lassen.", "timer_min": 15 },
+        "Inzwischen die Gurke in dünne Scheiben schneiden, leicht salzen und pfeffern.",
+        "Etwas Butter in einer Pfanne bei mittlerer Hitze schmelzen. Pro Pfannkuchen 2 EL Teig hineingeben, zu kleinen Fladen von ca. 10 cm verstreichen und je Seite 1–2 Minuten goldbraun braten.",
+        "Fertige Pfannkuchen im Ofen bei 80 °C warm halten, bis der ganze Teig verbraten ist.",
+        "Mit Preiselbeeren, Schmand und Gurkenscheiben servieren."
+      ],
+      "tags": ["vegetarisch", "schnell"],
+      "ablauf": [
+        "Spinat ausdrücken, Teig anrühren",
+        "15 min quellen – Gurke schneiden",
+        "Kleine Pfannkuchen portionsweise braten",
+        "Warm halten, mit Preiselbeeren servieren"
+      ],
+      "utensilien": ["Große beschichtete Pfanne", "Rührschüssel", "Schneebesen", "Pfannenwender", "Teller für den Ofen"],
+      "vorab": ["Spinat ca. 2 Stunden vorher auftauen lassen (oder in der Mikrowelle)", "Ofen auf 80 °C zum Warmhalten stellen"]
+    }
+  ]
+}

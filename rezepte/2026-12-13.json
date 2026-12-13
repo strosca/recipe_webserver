@@ -1,0 +1,89 @@
+{
+  "datum": "2026-12-13",
+  "rezepte": [
+    {
+      "name": "Pasta con cavolfiore – sizilianische Blumenkohl-Pasta mit Rosinen und Bröseln",
+      "beschreibung": "Blumenkohl wird mit Zwiebeln weich geschmort und grob zerdrückt, dazu süße Rosinen, geröstete Pinienkerne und knusprige Knoblauchbrösel. Ein Wintergericht aus Palermo, das mit wenigen Zutaten auskommt.",
+      "kueche": "sizilianisch",
+      "typ": "Pasta",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 10,
+      "portionen": 2,
+      "zutaten": [
+        "1 Kopf Blumenkohl (ca. 600 g)",
+        "200 g kurze Nudeln (z. B. Penne oder Casarecce)",
+        "1 Zwiebel",
+        "2 Zehen Knoblauch",
+        "2 EL Rosinen",
+        "2 EL Pinienkerne",
+        "4 EL Paniermehl",
+        "4 EL Olivenöl",
+        "1 Prise Safran (optional)",
+        "1 Prise Chiliflocken",
+        "40 g Pecorino oder Parmesan",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Einen großen Topf Salzwasser aufsetzen. Rosinen in einer Tasse mit warmem Wasser einweichen. Blumenkohl in kleine Röschen teilen, Zwiebel fein würfeln, Knoblauch hacken.",
+        { "text": "Blumenkohlröschen im kochenden Salzwasser 5 Minuten vorgaren, mit einem Schaumlöffel herausheben und das Wasser für die Nudeln im Topf lassen.", "timer_min": 5 },
+        "In einer großen Pfanne 1 EL Olivenöl erhitzen, Paniermehl, die Hälfte des Knoblauchs und die Pinienkerne darin goldbraun rösten, leicht salzen und in eine Schale füllen.",
+        { "text": "Nudeln im Blumenkohlwasser nach Packungsangabe ca. 10 Minuten bissfest garen.", "timer_min": 10 },
+        { "text": "Währenddessen restliches Öl in der Pfanne erhitzen, Zwiebel glasig dünsten, übrigen Knoblauch und Chili kurz mitbraten. Blumenkohl dazugeben und 8 Minuten braten, dabei mit dem Kochlöffel grob zerdrücken. Safran in 3 EL Nudelwasser auflösen und dazugeben.", "timer_min": 8 },
+        "Nudeln abgießen (1 Tasse Kochwasser aufheben), mit den abgetropften Rosinen in die Pfanne geben und mit etwas Kochwasser cremig schwenken. Pecorino unterheben, salzen, pfeffern und mit den Pinienkern-Bröseln bestreut servieren."
+      ],
+      "tags": ["vegetarisch", "schnell"],
+      "ablauf": [
+        "Wasser aufsetzen, Rosinen einweichen, Gemüse schneiden",
+        "Blumenkohl 5 min vorgaren",
+        "Brösel und Pinienkerne rösten",
+        "Nudeln kochen, parallel Blumenkohl schmoren",
+        "Alles schwenken, mit Bröseln servieren"
+      ],
+      "utensilien": ["großer Topf", "große Pfanne", "Schaumlöffel", "Sieb", "Reibe", "kleine Schale"],
+      "vorab": ["Nudelwasser aufsetzen"]
+    },
+    {
+      "name": "Kålpudding – schwedischer Kohlauflauf mit Hack und Salzkartoffeln",
+      "beschreibung": "Karamellig angebratener Weißkohl und würziges Hack mit Piment werden geschichtet und im Ofen gebacken – wie Kohlrouladen, nur ohne Wickeln. Dazu Salzkartoffeln und nach Belieben Preiselbeeren.",
+      "kueche": "schwedisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 45,
+      "portionen": 2,
+      "zutaten": [
+        "500 g Weißkohl (ca. ½ kleiner Kopf)",
+        "250 g veganes Hack (oder Rinderhack)",
+        "1 Zwiebel",
+        "1 Ei",
+        "3 EL Paniermehl",
+        "50 ml Milch",
+        "2 EL Butter",
+        "1 EL Zuckerrübensirup (oder brauner Zucker)",
+        "½ TL gemahlener Piment",
+        "150 ml Gemüsebrühe",
+        "500 g festkochende Kartoffeln",
+        "Salz, Pfeffer",
+        "Preiselbeeren zum Servieren"
+      ],
+      "schritte": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen und eine Auflaufform fetten. Paniermehl in der Milch einweichen.",
+        { "text": "Weißkohl vom Strunk befreien und in feine Streifen schneiden. Butter in einer großen Pfanne erhitzen, Kohl mit dem Sirup darin unter Wenden 10 Minuten goldbraun anbraten, salzen und pfeffern.", "timer_min": 10 },
+        "Währenddessen Zwiebel fein würfeln und mit Hack, Ei, eingeweichtem Paniermehl, Piment, ½ TL Salz und Pfeffer zu einem glatten Teig verkneten.",
+        "Die Hälfte des Kohls in die Form geben, die Hackmasse darauf verstreichen und mit dem restlichen Kohl bedecken. Brühe angießen.",
+        { "text": "Kålpudding 45–50 Minuten backen, bis der Kohl oben knusprig gebräunt ist; wird er zu dunkel, nach 25 Minuten mit Alufolie abdecken.", "timer_min": 45 },
+        { "text": "In der Backzeit Kartoffeln schälen, in Salzwasser 20 Minuten garen und abgießen.", "timer_min": 20 },
+        "Kålpudding 5 Minuten ruhen lassen, in Stücke schneiden und mit Kartoffeln, etwas Bratensaft aus der Form und Preiselbeeren servieren."
+      ],
+      "tags": ["vegan-möglich", "Wohlfühlessen"],
+      "ablauf": [
+        "Ofen vorheizen, Paniermehl einweichen",
+        "Kohl anbraten, parallel Hackmasse kneten",
+        "Kohl und Hack in die Form schichten",
+        "45 min backen – nebenbei Kartoffeln kochen",
+        "Kurz ruhen lassen, servieren"
+      ],
+      "utensilien": ["Auflaufform (ca. 20 × 25 cm)", "große Pfanne", "Rührschüssel", "mittlerer Topf", "Sparschäler", "Alufolie"],
+      "vorab": ["Ofen auf 200 °C vorheizen"]
+    }
+  ]
+}

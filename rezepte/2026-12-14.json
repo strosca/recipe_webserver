@@ -1,0 +1,93 @@
+{
+  "datum": "2026-12-14",
+  "rezepte": [
+    {
+      "name": "Kulajda – tschechische Pilzsuppe mit Dill und pochiertem Ei",
+      "beschreibung": "Cremige, leicht säuerliche Suppe aus Südböhmen mit Champignons, Kartoffeln und viel Dill, gekrönt von einem pochierten Ei. Wärmt an kalten Dezemberabenden und braucht nur einen Topf.",
+      "kueche": "tschechisch",
+      "typ": "Suppe",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 20,
+      "portionen": 2,
+      "zutaten": [
+        "250 g braune Champignons",
+        "300 g mehligkochende Kartoffeln",
+        "1 EL Butter",
+        "750 ml Gemüsebrühe",
+        "½ TL Kümmel",
+        "2 Lorbeerblätter",
+        "3 Pimentkörner",
+        "200 ml Sahne",
+        "1 EL Mehl",
+        "2–3 EL Weißweinessig",
+        "1 Bund Dill",
+        "2 Eier",
+        "Salz, Pfeffer",
+        "Bauernbrot zum Servieren"
+      ],
+      "schritte": [
+        "Kartoffeln schälen und in ca. 1 cm große Würfel schneiden. Champignons putzen und in Scheiben schneiden.",
+        { "text": "Butter in einem Topf erhitzen und die Pilze darin 5 Minuten kräftig anbraten, leicht salzen.", "timer_min": 5 },
+        { "text": "Kartoffeln, Brühe, Kümmel, Lorbeer und Piment zugeben, aufkochen und 15 Minuten köcheln, bis die Kartoffeln weich sind.", "timer_min": 15 },
+        { "text": "Sahne mit dem Mehl glatt rühren, in die Suppe rühren und unter Rühren 3 Minuten sämig köcheln lassen.", "timer_min": 3 },
+        "Lorbeer und Piment herausfischen. Suppe mit 1–2 EL Essig, Salz und Pfeffer deutlich säuerlich abschmecken. Dill hacken und zwei Drittel davon unterrühren.",
+        { "text": "In einem kleinen Topf Wasser mit 1 EL Essig zum Sieden bringen, die Eier einzeln hineingleiten lassen und 4 Minuten pochieren.", "timer_min": 4 },
+        "Suppe in tiefe Teller füllen, je ein pochiertes Ei hineinsetzen, mit restlichem Dill bestreuen und mit Bauernbrot servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Kartoffeln würfeln, Pilze schneiden",
+        "Pilze 5 min anbraten",
+        "15 min köcheln – Dill hacken, Eierwasser aufsetzen",
+        "Sahne einrühren, säuerlich abschmecken",
+        "Eier 4 min pochieren, anrichten"
+      ],
+      "utensilien": ["großer Topf", "kleiner Topf", "Schneebesen", "Schaumlöffel", "kleine Schüssel"],
+      "vorab": []
+    },
+    {
+      "name": "Walliser Cholera – Kartoffel-Apfel-Käse-Kuchen",
+      "beschreibung": "Ein gedeckter Blätterteigkuchen aus dem Wallis, gefüllt mit Kartoffeln, süßen Apfelspalten, Zwiebeln und würzigem Raclettekäse. Außen knusprig, innen schmelzig – dazu ein frischer Feldsalat.",
+      "kueche": "schweizerisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 45,
+      "portionen": 2,
+      "zutaten": [
+        "2 Rollen Blätterteig (je 275 g, Kühlregal)",
+        "400 g festkochende Kartoffeln",
+        "2 Zwiebeln",
+        "1 säuerlicher Apfel (z. B. Boskoop)",
+        "150 g Raclettekäse oder Bergkäse",
+        "1 EL Butter",
+        "1 Prise Muskatnuss",
+        "1 Ei",
+        "100 g Feldsalat",
+        "1 EL Weißweinessig",
+        "2 EL Rapsöl",
+        "½ TL Senf",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Kartoffeln schälen und in ca. 3 mm dünne Scheiben schneiden.",
+        { "text": "Kartoffelscheiben in kochendem Salzwasser 8 Minuten vorgaren, abgießen und ausdampfen lassen.", "timer_min": 8 },
+        { "text": "Währenddessen Zwiebeln in Streifen schneiden und in der Butter 5 Minuten glasig dünsten, mit Salz, Pfeffer und Muskat würzen.", "timer_min": 5 },
+        "Apfel vierteln, entkernen und in dünne Spalten schneiden. Käse in Scheiben schneiden oder grob reiben.",
+        "Springform mit Backpapier auslegen. Aus einer Teigrolle einen Kreis (ca. 24 cm) schneiden und mit Rand in die Form legen. Kartoffeln, Zwiebeln, Apfel und Käse abwechselnd einschichten, jede Kartoffellage leicht salzen und pfeffern.",
+        "Aus der zweiten Teigrolle einen Deckel (ca. 21 cm) schneiden, auflegen und die Ränder fest andrücken. Mit verquirltem Ei bestreichen und in die Mitte ein kleines Loch stechen.",
+        { "text": "Cholera im Ofen 35–40 Minuten goldbraun backen.", "timer_min": 35 },
+        { "text": "5 Minuten ruhen lassen. Inzwischen Feldsalat waschen und mit Essig, Öl, Senf, Salz und Pfeffer anmachen. Kuchen aufschneiden und mit dem Salat servieren.", "timer_min": 5 }
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Ofen vorheizen, Kartoffeln schneiden und vorgaren",
+        "Parallel Zwiebeln dünsten, Apfel und Käse schneiden",
+        "Kuchen schichten und mit Teig verschließen",
+        "35–40 min backen – Zeit zum Aufräumen",
+        "Kurz ruhen lassen, Feldsalat anmachen"
+      ],
+      "utensilien": ["Springform (Ø 20 cm)", "mittlerer Topf", "Pfanne", "Sieb", "Backpapier", "Backpinsel", "Salatschüssel"],
+      "vorab": ["Ofen auf 200 °C vorheizen", "Blätterteig 10 min vorher aus dem Kühlschrank nehmen", "Wasser für die Kartoffeln aufsetzen"]
+    }
+  ]
+}

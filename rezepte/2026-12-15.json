@@ -1,0 +1,135 @@
+{
+  "datum": "2026-12-15",
+  "rezepte": [
+    {
+      "name": "Fërgesë – albanischer Paprika-Tomaten-Käse-Topf aus dem Ofen",
+      "beschreibung": "Geröstete Paprika und Tomaten schmoren mit Zwiebeln, dann zieht cremiger Hüttenkäse mit Feta durch und alles backt blubbernd im Ofen. Mit kräftigem Bauernbrot zum Auftunken – ein Balkan-Klassiker, der wärmt.",
+      "kueche": "albanisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 28,
+      "portionen": 2,
+      "zutaten": [
+        "1 Glas geröstete rote Paprika (ca. 290 g Abtropfgewicht)",
+        "1 Zwiebel",
+        "2 Zehen Knoblauch",
+        "2 EL Olivenöl",
+        "1 EL Butter",
+        "1 TL Paprikapulver edelsüß",
+        "1 Dose stückige Tomaten (400 g)",
+        "1 Prise Zucker",
+        "½ TL getrockneter Oregano",
+        "200 g Hüttenkäse",
+        "100 g Feta",
+        "1 Ei",
+        "½ Bund glatte Petersilie",
+        "Salz, Pfeffer",
+        "4 Scheiben Bauernbrot zum Servieren"
+      ],
+      "schritte": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Zwiebel würfeln, Knoblauch fein hacken, Paprika abtropfen lassen und in Streifen schneiden.",
+        {
+          "text": "Olivenöl und Butter in einer Pfanne erhitzen, Zwiebel darin 5 Minuten glasig dünsten.",
+          "timer_min": 5
+        },
+        {
+          "text": "Knoblauch, Paprikapulver und Paprikastreifen 1 Minute mitbraten, dann Tomaten, Zucker und Oregano zugeben und offen 8 Minuten sämig einköcheln lassen.",
+          "timer_min": 8
+        },
+        "Inzwischen Hüttenkäse, die Hälfte des Fetas (zerbröselt) und das Ei in einer Schüssel verrühren und pfeffern.",
+        "Pfanne vom Herd nehmen, Käsemischung locker unterziehen, mit Salz abschmecken (Feta ist salzig) und alles in eine Auflaufform füllen. Restlichen Feta darüberbröseln.",
+        {
+          "text": "Fërgesë 20 Minuten backen, bis es am Rand blubbert und oben goldene Flecken hat.",
+          "timer_min": 20
+        },
+        "Petersilie hacken, darüberstreuen und mit Bauernbrot servieren."
+      ],
+      "tags": [
+        "vegetarisch",
+        "Wohlfühlessen"
+      ],
+      "ablauf": [
+        "Ofen vorheizen, Zwiebel und Paprika schneiden",
+        "Zwiebeln dünsten, Tomatensoße 8 min einköcheln",
+        "Währenddessen Käse-Ei-Mischung anrühren",
+        "Unterziehen, in die Form füllen",
+        "20 min backen – Zeit für den Abwasch"
+      ],
+      "utensilien": [
+        "Pfanne (ca. 26 cm)",
+        "Auflaufform (ca. 20 × 20 cm)",
+        "Schüssel",
+        "Schneidebrett und Messer",
+        "Sieb"
+      ],
+      "vorab": [
+        "Ofen auf 200 °C vorheizen"
+      ]
+    },
+    {
+      "name": "Westfälisches Blindhuhn – Bohnen-Eintopf mit Apfel und Birne",
+      "beschreibung": "Der westfälische Resteeintopf, in dem kein Huhn steckt: weiße und grüne Bohnen, Kartoffeln und Möhren köcheln mit Apfel und Birne zu einem mild süß-sauren Wintertopf. Knusprige Räuchertofu-Würfel übernehmen die Rolle des Specks.",
+      "kueche": "westfälisch",
+      "typ": "Eintopf",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 25,
+      "portionen": 2,
+      "zutaten": [
+        "1 Dose weiße Bohnen (400 g, abgetropft)",
+        "250 g grüne Bohnen (TK)",
+        "300 g festkochende Kartoffeln",
+        "2 Stück Möhren",
+        "1 Zwiebel",
+        "1 Stück säuerlicher Apfel (z. B. Boskoop)",
+        "1 Stück feste Birne",
+        "150 g Räuchertofu",
+        "2 EL Rapsöl",
+        "700 ml Gemüsebrühe",
+        "1 TL getrocknetes Bohnenkraut",
+        "1 EL Apfelessig",
+        "1 TL Zucker",
+        "½ Bund glatte Petersilie",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Zwiebel würfeln, Räuchertofu in kleine Würfel schneiden. Kartoffeln und Möhren schälen und in ca. 1,5 cm große Würfel schneiden.",
+        {
+          "text": "1 EL Öl in einem großen Topf erhitzen, Tofuwürfel darin 4 Minuten knusprig braten und herausnehmen.",
+          "timer_min": 4
+        },
+        {
+          "text": "Restliches Öl in den Topf geben, Zwiebel 3 Minuten andünsten. Kartoffeln, Möhren und Bohnenkraut zugeben, mit Brühe aufgießen, aufkochen und zugedeckt 10 Minuten köcheln.",
+          "timer_min": 10
+        },
+        {
+          "text": "Inzwischen Apfel und Birne vierteln, entkernen und in Spalten schneiden. Mit den grünen Bohnen in den Topf geben und weitere 10 Minuten köcheln.",
+          "timer_min": 10
+        },
+        {
+          "text": "Weiße Bohnen abspülen, unterrühren und 3 Minuten heiß werden lassen.",
+          "timer_min": 3
+        },
+        "Mit Apfelessig, Zucker, Salz und Pfeffer süß-sauer abschmecken. Petersilie hacken und mit den Tofuwürfeln über den Eintopf streuen."
+      ],
+      "tags": [
+        "vegan",
+        "Wohlfühlessen"
+      ],
+      "ablauf": [
+        "Gemüse und Tofu schneiden",
+        "Tofu knusprig braten, beiseitestellen",
+        "Zwiebel, Kartoffeln, Möhren 10 min köcheln",
+        "Währenddessen Apfel und Birne schneiden",
+        "Obst, grüne und weiße Bohnen zugeben, garen",
+        "Abschmecken, Tofu drüber – fertig"
+      ],
+      "utensilien": [
+        "Großer Topf mit Deckel (ca. 3 l)",
+        "Schneidebrett und Messer",
+        "Sparschäler",
+        "Sieb"
+      ],
+      "vorab": []
+    }
+  ]
+}

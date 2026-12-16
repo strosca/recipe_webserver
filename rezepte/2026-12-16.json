@@ -1,0 +1,125 @@
+{
+  "datum": "2026-12-16",
+  "rezepte": [
+    {
+      "name": "Toad in the Hole mit Ofenmöhren und Zwiebelsoße",
+      "beschreibung": "Englischer Klassiker: vegetarische Bratwürste in einem knusprig aufgegangenen Yorkshire-Pudding-Teig, dazu süße Ofenmöhren und eine kräftige Zwiebelsoße.",
+      "kueche": "englisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 40,
+      "portionen": 2,
+      "zutaten": [
+        "6 Stück vegetarische Bratwürstchen (ca. 300 g)",
+        "3 Stück Möhren",
+        "1 rote Zwiebel",
+        "3 EL Rapsöl",
+        "100 g Weizenmehl",
+        "2 Eier",
+        "150 ml Milch",
+        "1 TL getrockneter Thymian",
+        "1 Zwiebel",
+        "1 EL Butter",
+        "1 EL Weizenmehl",
+        "300 ml Gemüsebrühe",
+        "1 TL mittelscharfer Senf",
+        "1 TL Tomatenmark",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Möhren schälen und längs vierteln, rote Zwiebel in Spalten schneiden.",
+        {
+          "text": "Würstchen, Möhren und rote Zwiebel in der Form mit dem Rapsöl mischen und 15 Minuten im Ofen anbraten, bis Form und Fett richtig heiß sind.",
+          "timer_min": 15
+        },
+        "Inzwischen 100 g Mehl, Eier, Milch, Thymian, ½ TL Salz und Pfeffer zu einem glatten, flüssigen Teig verquirlen.",
+        {
+          "text": "Form herausnehmen, den Teig zügig um die Würstchen gießen und 25–30 Minuten backen, bis er hoch aufgegangen und goldbraun ist. Ofentür dabei nicht öffnen.",
+          "timer_min": 25
+        },
+        {
+          "text": "Währenddessen die Zwiebel in Ringe schneiden und in der Butter bei mittlerer Hitze 8–10 Minuten goldbraun schmoren.",
+          "timer_min": 8
+        },
+        {
+          "text": "1 EL Mehl über die Zwiebeln stäuben, kurz anschwitzen, Brühe, Senf und Tomatenmark einrühren und 5 Minuten sämig köcheln. Mit Salz und Pfeffer abschmecken.",
+          "timer_min": 5
+        },
+        "Toad in the Hole in Stücke schneiden und mit Ofenmöhren und Zwiebelsoße servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Ofen vorheizen, Möhren und Zwiebel schneiden",
+        "Würstchen 15 min vorbraten – Teig anrühren",
+        "Teig drauf, 25 min backen",
+        "Währenddessen Zwiebelsoße kochen",
+        "Aufschneiden und servieren"
+      ],
+      "utensilien": [
+        "Auflaufform oder Bräter (ca. 20 × 30 cm, Metall ideal)",
+        "Rührschüssel",
+        "Schneebesen",
+        "kleiner Topf",
+        "Schneidebrett und Messer",
+        "Sparschäler"
+      ],
+      "vorab": [
+        "Ofen auf 220 °C vorheizen",
+        "Eier und Milch rausstellen"
+      ]
+    },
+    {
+      "name": "Patatas a la importancia – Kartoffeln in Safran-Knoblauch-Soße",
+      "beschreibung": "Spanisches Hausmannsgericht: Kartoffelscheiben in Mehl und Ei ausgebacken und dann in einer Soße aus Weißwein, Knoblauch, Safran und Petersilie weich geschmort. Mit Weißbrot zum Tunken.",
+      "kueche": "spanisch",
+      "typ": "Pfannengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 25,
+      "portionen": 2,
+      "zutaten": [
+        "600 g festkochende Kartoffeln",
+        "2 Eier",
+        "5 EL Weizenmehl",
+        "100 ml Olivenöl",
+        "1 Zwiebel",
+        "3 Zehen Knoblauch",
+        "100 ml trockener Weißwein",
+        "400 ml Gemüsebrühe",
+        "1 Prise Safran (oder ½ TL Kurkuma)",
+        "½ Bund glatte Petersilie",
+        "Salz, Pfeffer",
+        "Weißbrot zum Servieren"
+      ],
+      "schritte": [
+        "Kartoffeln schälen, in 1 cm dicke Scheiben schneiden und leicht salzen. Zwiebel und Knoblauch fein hacken, Petersilie hacken.",
+        "Eier in einem tiefen Teller verquirlen, 4 EL Mehl in einen zweiten geben. Kartoffelscheiben erst im Mehl wenden, dann durchs Ei ziehen und im heißen Olivenöl portionsweise von jeder Seite ca. 2 Minuten goldbraun braten. Auf Küchenpapier abtropfen lassen.",
+        {
+          "text": "Öl bis auf 2 EL abgießen. Zwiebel darin 4–5 Minuten glasig dünsten, Knoblauch 1 Minute mitbraten.",
+          "timer_min": 4
+        },
+        "1 EL Mehl einrühren, mit Weißwein ablöschen, Brühe, Safran und die Hälfte der Petersilie zugeben und aufkochen.",
+        {
+          "text": "Kartoffelscheiben in die Soße legen, zudecken und bei kleiner Hitze 20–25 Minuten schmoren, bis sie weich sind. Pfanne zwischendurch rütteln.",
+          "timer_min": 20
+        },
+        "Mit Salz und Pfeffer abschmecken, mit restlicher Petersilie bestreuen und mit Weißbrot servieren."
+      ],
+      "tags": ["vegetarisch"],
+      "ablauf": [
+        "Kartoffeln schneiden, Zwiebel und Knoblauch hacken",
+        "Kartoffeln panieren und goldbraun braten",
+        "Soße aus Zwiebel, Wein und Brühe ansetzen",
+        "20 min schmoren – Zeit für den Abwasch",
+        "Mit Petersilie und Brot servieren"
+      ],
+      "utensilien": [
+        "große tiefe Pfanne mit Deckel (ca. 28 cm)",
+        "2 tiefe Teller zum Panieren",
+        "Küchenpapier",
+        "Schneidebrett und Messer",
+        "Sparschäler"
+      ],
+      "vorab": []
+    }
+  ]
+}

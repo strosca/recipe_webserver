@@ -1,0 +1,88 @@
+{
+  "datum": "2026-12-17",
+  "rezepte": [
+    {
+      "name": "Tiroler Kaspressknödel in Gemüsebrühe",
+      "beschreibung": "Knusprig gebratene Käseknödel aus Knödelbrot und würzigem Bergkäse, serviert in heißer Brühe mit Schnittlauch – Hüttenküche für einen kalten Dezemberabend.",
+      "kueche": "österreichisch",
+      "typ": "Suppe",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 15,
+      "portionen": 2,
+      "zutaten": [
+        "150 g Knödelbrot (Semmelwürfel)",
+        "1 Zwiebel",
+        "1 EL Butter",
+        "120 ml Milch",
+        "2 Eier",
+        "120 g würziger Bergkäse",
+        "1 Bund Schnittlauch",
+        "2 EL Weizenmehl",
+        "1 Prise Muskatnuss",
+        "1 Stück Möhre",
+        "800 ml Gemüsebrühe",
+        "4 EL Rapsöl",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        { "text": "Zwiebel fein würfeln und in der Butter in einer kleinen Pfanne etwa 3 Minuten glasig dünsten.", "timer_min": 3 },
+        "Bergkäse grob reiben, Schnittlauch in feine Röllchen schneiden. Knödelbrot mit Milch, Eiern, Zwiebel, Käse, der Hälfte des Schnittlauchs, Mehl, Salz, Pfeffer und Muskat in einer Schüssel mit den Händen gut verkneten.",
+        { "text": "Masse 15 Minuten ziehen lassen. Währenddessen die Möhre schälen und in feine Würfel schneiden.", "timer_min": 15 },
+        "Mit nassen Händen 6 Knödel formen und auf etwa 2 cm Dicke flach drücken.",
+        { "text": "Brühe mit den Möhrenwürfeln aufkochen und bei kleiner Hitze 8 Minuten köcheln lassen.", "timer_min": 8 },
+        { "text": "Gleichzeitig das Öl in einer großen Pfanne erhitzen und die Knödel bei mittlerer Hitze pro Seite 4 Minuten goldbraun braten.", "timer_min": 4 },
+        "Je 3 Knödel in tiefe Teller legen, heiße Brühe mit Möhren angießen und mit dem restlichen Schnittlauch bestreuen."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Zwiebel dünsten, Knödelmasse verkneten",
+        "15 min ziehen lassen – Möhre schneiden",
+        "Knödel formen und flach drücken",
+        "Brühe köcheln, parallel Knödel braten",
+        "Anrichten, Schnittlauch drüber"
+      ],
+      "utensilien": ["große Schüssel", "Reibe", "kleine Pfanne", "große Pfanne", "mittlerer Topf", "Pfannenwender"],
+      "vorab": []
+    },
+    {
+      "name": "Kugelis – litauischer Kartoffelauflauf mit Dill-Schmand",
+      "beschreibung": "Fein geriebene Kartoffeln mit gebratenen Zwiebeln und rauchigem Tofu, im Ofen gebacken, bis die Kruste goldbraun und knusprig ist. Dazu kühler Dill-Schmand.",
+      "kueche": "litauisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 60,
+      "portionen": 2,
+      "zutaten": [
+        "800 g mehligkochende Kartoffeln",
+        "1 große Zwiebel",
+        "150 g Räuchertofu",
+        "2 EL Butter",
+        "100 ml Milch",
+        "2 Eier",
+        "1 TL Salz",
+        "½ TL getrockneter Majoran",
+        "150 g Schmand",
+        "½ Bund Dill",
+        "Pfeffer"
+      ],
+      "schritte": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen und eine Auflaufform (ca. 20 × 20 cm) mit 1 TL der Butter einfetten.",
+        { "text": "Zwiebel und Räuchertofu klein würfeln und in der restlichen Butter etwa 5 Minuten goldbraun braten.", "timer_min": 5 },
+        "Kartoffeln schälen, fein reiben und in einem sauberen Küchentuch kräftig ausdrücken. Milch kurz erhitzen.",
+        "Sofort heiße Milch, Eier, Salz, Pfeffer, Majoran und die Zwiebel-Tofu-Mischung unter die Kartoffelmasse rühren und in die Form streichen.",
+        { "text": "Kugelis 50–55 Minuten backen, bis die Oberfläche tief goldbraun und knusprig ist.", "timer_min": 50 },
+        { "text": "Kurz 10 Minuten ruhen lassen. Währenddessen Dill hacken und mit Schmand, Salz und Pfeffer verrühren.", "timer_min": 10 },
+        "In Stücke schneiden und mit Dill-Schmand servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Ofen vorheizen, Zwiebel und Tofu braten",
+        "Kartoffeln reiben, ausdrücken, Masse anrühren",
+        "50 min backen – Zeit zum Aufräumen",
+        "10 min ruhen, Dill-Schmand anrühren"
+      ],
+      "utensilien": ["Auflaufform (ca. 20 × 20 cm)", "feine Reibe oder Küchenmaschine", "sauberes Küchentuch", "Pfanne", "kleiner Topf", "große Schüssel"],
+      "vorab": ["Ofen auf 200 °C vorheizen"]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "datum": "2026-12-18",
+  "rezepte": [
+    {
+      "name": "Proja – serbischer Maisauflauf mit Schafskäse und Ajvar",
+      "beschreibung": "Goldgelber, saftiger Maisauflauf mit knuspriger Kruste und salzigem Schafskäse. Dazu gibt es würzigen Ajvar-Joghurt und einen frischen Möhren-Apfel-Salat.",
+      "kueche": "serbisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 45,
+      "portionen": 2,
+      "zutaten": [
+        "150 g feiner Maisgrieß (Polenta)",
+        "50 g Weizenmehl",
+        "2 TL Backpulver",
+        "½ TL Salz",
+        "2 Eier",
+        "350 g Naturjoghurt",
+        "100 ml Milch",
+        "4 EL Sonnenblumenöl",
+        "150 g Feta (Schafskäse)",
+        "3 EL Ajvar (Glas)",
+        "2 Möhren",
+        "1 säuerlicher Apfel (z. B. Boskoop)",
+        "1 EL Zitronensaft",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Eine Auflaufform (ca. 20 × 20 cm) mit 1 TL vom Öl auspinseln.",
+        "Eier mit 200 g Joghurt, der Milch und 2 ½ EL Öl in einer Schüssel verquirlen. Maisgrieß und ½ TL Salz unterrühren.",
+        { "text": "Masse 10 Minuten quellen lassen. Währenddessen Möhren und Apfel grob raspeln und mit Zitronensaft, dem restlichen Öl, Salz und Pfeffer mischen.", "timer_min": 10 },
+        "Mehl und Backpulver mischen und kurz unter die Maismasse rühren. Feta zerbröckeln, zwei Drittel davon unterheben. Teig in die Form füllen und den übrigen Feta darüberstreuen.",
+        { "text": "Proja auf mittlerer Schiene 30–35 Minuten goldbraun backen, bis an einem Holzstäbchen kein Teig mehr klebt.", "timer_min": 30 },
+        "Den restlichen Joghurt (150 g) mit dem Ajvar verrühren und mit Pfeffer abschmecken.",
+        { "text": "Proja 5 Minuten in der Form ruhen lassen, dann in Stücke schneiden und mit Ajvar-Joghurt und Salat servieren.", "timer_min": 5 }
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Ofen vorheizen, Maismasse anrühren",
+        "10 min quellen – Möhren-Apfel-Salat machen",
+        "Mehl und Feta unterheben, Form füllen",
+        "30 min backen – Ajvar-Joghurt rühren, aufräumen",
+        "5 min ruhen lassen, anschneiden"
+      ],
+      "utensilien": ["Auflaufform (ca. 20 × 20 cm)", "große Schüssel", "Schneebesen", "Reibe", "Salatschüssel", "kleine Schüssel"],
+      "vorab": ["Ofen auf 200 °C vorheizen"]
+    },
+    {
+      "name": "Tojásos nokedli – ungarische Eiernockerln mit Endiviensalat",
+      "beschreibung": "Selbst gemachte kleine Nockerln, in Butter geschwenkt und mit cremig gestocktem Ei umhüllt. Der süß-saure Endiviensalat bringt die nötige Frische.",
+      "kueche": "ungarisch",
+      "typ": "Pfannengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 10,
+      "portionen": 2,
+      "zutaten": [
+        "250 g Weizenmehl",
+        "5 Eier",
+        "125 ml Wasser",
+        "1 TL Salz",
+        "½ Kopf Endiviensalat",
+        "2 EL Weißweinessig",
+        "1 TL Zucker",
+        "1 EL Sonnenblumenöl",
+        "2 EL Butter",
+        "½ Bund Schnittlauch",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Einen großen Topf Salzwasser aufsetzen. Mehl, 2 Eier, 125 ml Wasser und 1 TL Salz mit einem Kochlöffel zu einem zähen Teig rühren. Nur so lange rühren, bis kein trockenes Mehl mehr zu sehen ist.",
+        { "text": "Teig 10 Minuten ruhen lassen. Währenddessen Endivie waschen, trocken schleudern und in feine Streifen schneiden, Schnittlauch in Röllchen schneiden.", "timer_min": 10 },
+        "Essig, Zucker, Öl, 2 EL Wasser, Salz und Pfeffer zu einem Dressing verrühren. Die restlichen 3 Eier mit etwas Salz und Pfeffer verquirlen.",
+        { "text": "Teig portionsweise durch einen Spätzlehobel ins siedende Wasser drücken. Wenn die Nockerln oben schwimmen, noch 1 Minute ziehen lassen (insgesamt etwa 3 Minuten), dann mit der Schaumkelle herausheben und abtropfen lassen.", "timer_min": 3 },
+        "Butter in einer großen Pfanne bei mittlerer Hitze aufschäumen lassen und die Nockerln darin kurz schwenken.",
+        "Verquirlte Eier darübergießen und unter Wenden 1–2 Minuten stocken lassen, bis das Ei gerade fest ist.",
+        "Endivie mit dem Dressing mischen. Nockerln mit Schnittlauch und Pfeffer bestreuen und sofort mit dem Salat servieren."
+      ],
+      "tags": ["vegetarisch", "schnell", "Wohlfühlessen"],
+      "ablauf": [
+        "Salzwasser aufsetzen, Teig rühren",
+        "10 min ruhen – Salat und Schnittlauch schneiden",
+        "Dressing anrühren, Eier verquirlen",
+        "Nockerln portionsweise garen",
+        "In Butter schwenken, Ei stocken lassen"
+      ],
+      "utensilien": ["großer Topf", "große Pfanne", "Spätzlehobel (oder grobe Lochreibe)", "Schaumkelle", "Rührschüssel", "Kochlöffel", "Salatschüssel"],
+      "vorab": ["Großen Topf Salzwasser aufsetzen"]
+    }
+  ]
+}

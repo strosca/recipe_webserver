@@ -1,0 +1,121 @@
+{
+  "datum": "2026-12-19",
+  "rezepte": [
+    {
+      "name": "Zapečeni štrukli – überbackene Quarkrollen mit Chicorée-Orangen-Salat",
+      "beschreibung": "Zarte Teigrollen mit cremiger Quarkfüllung, unter einer Sahnehaube goldbraun überbacken – ein Klassiker aus der Gegend um Zagreb. Frische Lasagneblätter sparen das Teigausziehen, der herb-fruchtige Salat bringt Frische dazu.",
+      "kueche": "kroatisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 35,
+      "portionen": 2,
+      "zutaten": [
+        "250 g Magerquark",
+        "150 g Schmand",
+        "1 Ei",
+        "250 g frische Lasagneblätter (Kühlregal)",
+        "150 ml Sahne",
+        "100 ml Milch",
+        "1 EL Butter",
+        "1 Prise Muskatnuss",
+        "2 Stück Chicorée",
+        "1 Orange",
+        "1 EL Weißweinessig",
+        "2 EL Rapsöl",
+        "1 TL Honig",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Ofen auf 190 °C Ober-/Unterhitze vorheizen. Auflaufform mit der Hälfte der Butter ausstreichen.",
+        "Quark, 100 g Schmand, Ei, ½ TL Salz und etwas Pfeffer glatt verrühren.",
+        "Lasagneblätter quer halbieren, dünn mit der Quarkmasse bestreichen und aufrollen. Mit der Naht nach unten nebeneinander in die Form legen.",
+        "Sahne, Milch, restlichen Schmand, Muskatnuss und 1 Prise Salz verquirlen. Gleichmäßig über die Rollen gießen, sodass der Teig überall benetzt ist, und die restliche Butter in Flöckchen daraufsetzen.",
+        {
+          "text": "Auf mittlerer Schiene 30–35 Minuten backen, bis die Oberfläche goldbraun ist und die Soße leicht stockt.",
+          "timer_min": 30
+        },
+        "Währenddessen Orange schälen und würfeln, Chicorée vom Strunk befreien und in Streifen schneiden. Essig, Öl, Honig, Salz und Pfeffer verrühren und beides damit mischen.",
+        {
+          "text": "Štrukli aus dem Ofen nehmen, 5 Minuten ruhen lassen und mit dem Salat servieren.",
+          "timer_min": 5
+        }
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Ofen vorheizen, Quarkfüllung rühren",
+        "Teigblätter füllen, rollen, Sahneguss darüber",
+        "30 min backen – währenddessen Salat machen",
+        "5 min ruhen lassen, servieren"
+      ],
+      "utensilien": [
+        "Auflaufform (ca. 20 × 30 cm)",
+        "2 Rührschüsseln",
+        "Schneebesen",
+        "Salatschüssel",
+        "Schneidebrett und Messer"
+      ],
+      "vorab": ["Ofen auf 190 °C Ober-/Unterhitze vorheizen"]
+    },
+    {
+      "name": "Bruinebonensoep – holländische Bohnensuppe mit Gouda-Broten",
+      "beschreibung": "Sämige Suppe aus roten Bohnen mit Lauch, Möhre und einem Hauch Curry, wie man sie in den Niederlanden im Winter löffelt. Dazu gibt es Roggenbrot mit Senf und geschmolzenem Gouda.",
+      "kueche": "niederländisch",
+      "typ": "Suppe",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 20,
+      "portionen": 2,
+      "zutaten": [
+        "2 Dosen Kidneybohnen (je 400 g)",
+        "1 Zwiebel",
+        "1 Stange Lauch",
+        "1 Möhre",
+        "1 Zehe Knoblauch",
+        "2 EL Rapsöl",
+        "2 EL Tomatenmark",
+        "1 TL Currypulver",
+        "1 TL Paprikapulver edelsüß",
+        "700 ml Gemüsebrühe",
+        "1 Lorbeerblatt",
+        "1 EL Apfelessig",
+        "2 Scheiben Roggenbrot",
+        "1 TL mittelscharfer Senf",
+        "80 g mittelalter Gouda in Scheiben",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Bohnen in ein Sieb abgießen und abspülen. Zwiebel und Möhre schälen und fein würfeln, Lauch gründlich waschen und in dünne Ringe schneiden, Knoblauch hacken.",
+        {
+          "text": "Öl im Topf erhitzen. Zwiebel, Möhre und Lauch bei mittlerer Hitze 5 Minuten anschwitzen, dabei gelegentlich rühren.",
+          "timer_min": 5
+        },
+        "Knoblauch, Tomatenmark, Currypulver und Paprikapulver zugeben und 1 Minute unter Rühren mitrösten.",
+        {
+          "text": "Bohnen, Gemüsebrühe und Lorbeerblatt zugeben, aufkochen und zugedeckt bei kleiner Hitze 20 Minuten köcheln lassen.",
+          "timer_min": 20
+        },
+        {
+          "text": "Gegen Ende der Kochzeit Roggenbrote mit Senf bestreichen, mit Gouda belegen und in einer Pfanne mit Deckel bei mittlerer Hitze 4–5 Minuten rösten, bis der Käse schmilzt.",
+          "timer_min": 4
+        },
+        "Lorbeerblatt entfernen. Suppe mit dem Pürierstab nur kurz anpürieren, sodass sie sämig wird, aber noch viele ganze Bohnen enthält.",
+        "Mit Apfelessig, Salz und Pfeffer abschmecken und mit den Gouda-Broten servieren."
+      ],
+      "tags": ["vegetarisch", "meal-prep"],
+      "ablauf": [
+        "Bohnen abspülen, Gemüse schneiden",
+        "Gemüse anschwitzen, Gewürze mitrösten",
+        "20 min köcheln – Zeit für den Abwasch",
+        "Gegen Ende Gouda-Brote rösten",
+        "Suppe anpürieren, abschmecken, servieren"
+      ],
+      "utensilien": [
+        "Großer Topf mit Deckel (ca. 3 l)",
+        "Pfanne mit Deckel",
+        "Sieb",
+        "Pürierstab",
+        "Schneidebrett und Messer"
+      ],
+      "vorab": []
+    }
+  ]
+}

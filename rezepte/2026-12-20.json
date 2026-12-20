@@ -1,0 +1,134 @@
+{
+  "datum": "2026-12-20",
+  "rezepte": [
+    {
+      "name": "Rødbedebøffer – dänische Rote-Bete-Frikadellen mit Ofenpastinaken und Meerrettich-Dip",
+      "beschreibung": "Außen knusprig, innen saftig: Rote-Bete-Frikadellen mit Haferflocken und Feta, die zusammen mit süßlichen Pastinaken im Ofen garen. Dazu ein kühler Dip mit Meerrettich und Dill.",
+      "kueche": "dänisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 35,
+      "portionen": 2,
+      "zutaten": [
+        "500 g Pastinaken",
+        "300 g rohe Rote Bete",
+        "1 kleine Zwiebel",
+        "60 g zarte Haferflocken",
+        "1 Ei",
+        "80 g Feta",
+        "3 EL Rapsöl",
+        "½ TL getrockneter Thymian",
+        "150 g Skyr oder Naturjoghurt",
+        "1 EL Meerrettich (Glas)",
+        "½ Bund Dill",
+        "1 TL Zitronensaft",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen und ein Backblech mit Backpapier belegen.",
+        "Rote Bete schälen und grob raspeln (am besten mit Handschuhen), Zwiebel schälen und fein würfeln. Beides mit Haferflocken, Ei, zerbröseltem Feta, Thymian, ½ TL Salz und Pfeffer gut verkneten. Die Masse beiseitestellen, damit die Haferflocken quellen.",
+        "Pastinaken schälen, in fingerdicke Stifte schneiden und auf einer Hälfte des Blechs mit 1 EL Öl, Salz und Pfeffer mischen.",
+        {
+          "text": "Pastinaken 10 Minuten vorbacken, währenddessen ruht die Rote-Bete-Masse.",
+          "timer_min": 10
+        },
+        "Aus der Masse mit feuchten Händen 6 flache Frikadellen formen und fest zusammendrücken. Auf die freie Blechhälfte setzen, mit dem restlichen Öl bepinseln und die Pastinaken wenden.",
+        {
+          "text": "Alles weitere 25–30 Minuten backen, bis die Frikadellen fest und die Pastinaken goldbraun sind. Die Frikadellen nach etwa 15 Minuten vorsichtig wenden.",
+          "timer_min": 25
+        },
+        "Dill hacken und mit Skyr, Meerrettich, Zitronensaft und etwas Salz verrühren. Frikadellen und Pastinaken mit dem Dip servieren."
+      ],
+      "tags": [
+        "vegetarisch",
+        "Wohlfühlessen"
+      ],
+      "ablauf": [
+        "Ofen vorheizen, Rote-Bete-Masse verkneten",
+        "Pastinaken schneiden und 10 min vorbacken",
+        "Frikadellen formen und aufs Blech setzen",
+        "25 min backen – währenddessen Dip rühren, aufräumen",
+        "Mit Meerrettich-Dip servieren"
+      ],
+      "utensilien": [
+        "Backblech mit Backpapier",
+        "Küchenreibe (grob)",
+        "große Schüssel",
+        "kleine Schüssel für den Dip",
+        "Backpinsel",
+        "Einweghandschuhe"
+      ],
+      "vorab": [
+        "Ofen auf 200 °C vorheizen"
+      ]
+    },
+    {
+      "name": "Froġa tat-tarja – maltesisches Nudel-Omelett mit Tomaten-Oliven-Soße",
+      "beschreibung": "Dünne Nudeln, Eier und Käse werden in der Pfanne zu einem goldbraunen, knusprigen Kuchen. Eine würzige Tomatensoße mit Oliven und Kapern macht daraus ein schnelles Abendessen.",
+      "kueche": "maltesisch",
+      "typ": "Pfannengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 15,
+      "portionen": 2,
+      "zutaten": [
+        "160 g Capellini oder Spaghettini",
+        "4 Eier",
+        "60 g geriebener Hartkäse (vegetarisch, Parmesan-Art)",
+        "½ Bund Petersilie",
+        "3 EL Olivenöl",
+        "1 Zwiebel",
+        "2 Zehen Knoblauch",
+        "1 Dose gehackte Tomaten (400 g)",
+        "50 g entsteinte grüne Oliven",
+        "1 EL Kapern",
+        "½ TL getrockneter Oregano",
+        "1 Prise Zucker",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Einen Topf Salzwasser aufsetzen. Zwiebel und Knoblauch schälen und fein würfeln, Oliven in Ringe schneiden, Petersilie hacken.",
+        "Zwiebel und Knoblauch in einem kleinen Topf in 1 EL Olivenöl kurz glasig dünsten. Tomaten, Oliven, Kapern, Oregano und Zucker einrühren.",
+        {
+          "text": "Soße bei kleiner Hitze 15 Minuten offen köcheln lassen, dann mit Salz und Pfeffer abschmecken. Währenddessen mit den Nudeln weitermachen.",
+          "timer_min": 15
+        },
+        {
+          "text": "Nudeln im Salzwasser nach Packungsangabe 3–5 Minuten bissfest garen, abgießen, kalt abschrecken und sehr gut abtropfen lassen.",
+          "timer_min": 3
+        },
+        "Eier mit Käse, Petersilie, etwas Salz und reichlich Pfeffer verquirlen und die Nudeln gründlich untermischen.",
+        {
+          "text": "1 EL Olivenöl in einer beschichteten Pfanne erhitzen, Nudelmasse hineingeben, flach drücken und bei mittlerer Hitze 6–7 Minuten braten, bis die Unterseite goldbraun ist.",
+          "timer_min": 6
+        },
+        {
+          "text": "Das Omelett mithilfe eines großen Tellers wenden, das restliche Öl in die Pfanne geben und die zweite Seite 5 Minuten braten, bis das Ei vollständig gestockt ist.",
+          "timer_min": 5
+        },
+        "Omelett auf ein Brett gleiten lassen, in Stücke schneiden und mit der Tomaten-Oliven-Soße servieren."
+      ],
+      "tags": [
+        "vegetarisch",
+        "schnell"
+      ],
+      "ablauf": [
+        "Nudelwasser aufsetzen, Zwiebel und Knoblauch schneiden",
+        "Soße 15 min köcheln, währenddessen Nudeln kochen",
+        "Nudeln mit Eiern und Käse mischen",
+        "11 min braten, zwischendurch einmal wenden",
+        "In Stücke schneiden, mit Soße servieren"
+      ],
+      "utensilien": [
+        "großer Topf für die Nudeln",
+        "kleiner Topf für die Soße",
+        "beschichtete Pfanne (24 cm)",
+        "große Schüssel",
+        "Sieb",
+        "großer flacher Teller zum Wenden"
+      ],
+      "vorab": [
+        "Salzwasser für die Nudeln aufsetzen"
+      ]
+    }
+  ]
+}

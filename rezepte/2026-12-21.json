@@ -1,0 +1,94 @@
+{
+  "datum": "2026-12-21",
+  "rezepte": [
+    {
+      "name": "Linsen mit Spätzle und Saitenwürstle",
+      "beschreibung": "Der schwäbische Sonntagsklassiker: sämige Linsen mit einem kräftigen Schuss Essig, dazu in Butter geschwenkte Spätzle und vegetarische Würstchen. Wärmt von innen an kalten Dezembertagen.",
+      "kueche": "schwäbisch",
+      "typ": "Eintopf",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 35,
+      "portionen": 2,
+      "zutaten": [
+        "150 g Tellerlinsen (trocken, z. B. Alb-Leisa)",
+        "1 Zwiebel",
+        "1 Möhre",
+        "80 g Knollensellerie",
+        "1 EL Rapsöl",
+        "1 EL Weizenmehl",
+        "700 ml Gemüsebrühe",
+        "1 Blatt Lorbeer",
+        "2–3 EL Rotweinessig",
+        "1 TL mittelscharfer Senf",
+        "1 TL Zucker",
+        "4 Stück vegetarische Wiener Würstchen (ca. 200 g)",
+        "400 g frische Spätzle (Kühlregal)",
+        "1 EL Butter",
+        "½ Bund glatte Petersilie",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Zwiebel, Möhre und Sellerie schälen und in kleine Würfel schneiden.",
+        "Öl in einem Topf erhitzen, das Gemüse darin 3 Minuten anschwitzen, dann das Mehl darüberstäuben und unter Rühren kurz hell anrösten.",
+        { "text": "Brühe angießen, Linsen und Lorbeerblatt zugeben und alles zugedeckt 30 Minuten leise köcheln lassen, bis die Linsen weich sind. Gelegentlich umrühren, bei Bedarf etwas Wasser nachgießen.", "timer_min": 30 },
+        { "text": "Würstchen auf die Linsen legen und zugedeckt 5 Minuten mit erhitzen.", "timer_min": 5 },
+        { "text": "Gleichzeitig Butter in einer Pfanne zerlassen und die Spätzle darin 5 Minuten schwenken, bis sie heiß und leicht goldig sind.", "timer_min": 5 },
+        "Lorbeerblatt entfernen, Linsen mit Essig, Senf, Zucker, Salz und Pfeffer kräftig süß-sauer abschmecken. Petersilie hacken und mit Spätzle und Würstchen servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Zwiebel, Möhre, Sellerie würfeln",
+        "Gemüse anschwitzen, Mehl anrösten",
+        "30 min köcheln – Zeit für den Abwasch",
+        "Würstchen erhitzen, parallel Spätzle schwenken",
+        "Süß-sauer abschmecken und servieren"
+      ],
+      "utensilien": ["mittlerer Topf mit Deckel", "große Pfanne", "Schneidebrett und Messer", "Kochlöffel"],
+      "vorab": []
+    },
+    {
+      "name": "Zupa ogórkowa – polnische Gewürzgurkensuppe mit Kartoffeln und Dill",
+      "beschreibung": "Eine sämige, angenehm säuerliche Kartoffelsuppe mit geriebenen Gewürzgurken, Schmand und viel Dill – in Polen ein Winterliebling. Dazu kräftiges Roggenbrot.",
+      "kueche": "polnisch",
+      "typ": "Suppe",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 25,
+      "portionen": 2,
+      "zutaten": [
+        "1 EL Butter",
+        "1 Zwiebel",
+        "2 Möhren",
+        "100 g Knollensellerie",
+        "400 g mehligkochende Kartoffeln",
+        "900 ml Gemüsebrühe",
+        "1 Blatt Lorbeer",
+        "3 Stück Pimentkörner",
+        "4 Stück Gewürzgurken (ca. 250 g, aus dem Glas)",
+        "100 ml Gurkenwasser (aus dem Glas)",
+        "150 g Schmand",
+        "1 EL Weizenmehl",
+        "½ Bund Dill",
+        "Salz, Pfeffer",
+        "4 Scheiben Roggenbrot zum Servieren"
+      ],
+      "schritte": [
+        "Zwiebel, Möhren, Sellerie und Kartoffeln schälen. Zwiebel fein würfeln, Möhren und Sellerie grob raspeln, Kartoffeln in 1 cm große Würfel schneiden.",
+        { "text": "Butter in einem Topf zerlassen, Zwiebel darin glasig dünsten, dann Möhren und Sellerie zugeben und 3 Minuten mitdünsten.", "timer_min": 3 },
+        { "text": "Kartoffeln, Brühe, Lorbeer und Piment zugeben, aufkochen und 15 Minuten köcheln lassen. Währenddessen die Gewürzgurken grob raspeln.", "timer_min": 15 },
+        { "text": "Geraspelte Gurken und Gurkenwasser einrühren und weitere 10 Minuten köcheln lassen.", "timer_min": 10 },
+        "Schmand mit Mehl und einer Kelle heißer Suppe glatt rühren, in die Suppe geben und unter Rühren 2 Minuten sanft kochen lassen, bis sie leicht bindet.",
+        "Lorbeer und Piment entfernen, mit Salz und Pfeffer abschmecken (eventuell noch einen Schuss Gurkenwasser zugeben). Dill hacken, unterrühren und mit Roggenbrot servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Gemüse schälen, raspeln und würfeln",
+        "Zwiebel und Gemüse andünsten",
+        "15 min köcheln – währenddessen Gurken raspeln",
+        "Gurken zugeben, 10 min köcheln",
+        "Mit Schmand binden, Dill unterrühren"
+      ],
+      "utensilien": ["großer Topf (ca. 3 l)", "Reibe", "Schneidebrett und Messer", "Sparschäler", "kleine Schüssel", "Schöpfkelle"],
+      "vorab": []
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "datum": "2026-12-22",
+  "rezepte": [
+    {
+      "name": "Revithosoupa – griechische Kichererbsensuppe mit Zitrone und Rosmarin",
+      "beschreibung": "Sämige Kichererbsensuppe von den Kykladen, mit viel Olivenöl, Zitrone und Rosmarin – einfach, wärmend und mit Feta und Brot ein echtes Winteressen.",
+      "kueche": "griechisch",
+      "typ": "Suppe",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 20,
+      "portionen": 2,
+      "zutaten": [
+        "2 Dosen Kichererbsen (je 400 g, abgetropft und abgespült)",
+        "1 Zwiebel",
+        "1 Möhre",
+        "1 Stange Staudensellerie",
+        "2 Zehen Knoblauch",
+        "4 EL Olivenöl",
+        "1 Zweig Rosmarin",
+        "1 Stück Lorbeerblatt",
+        "700 ml Gemüsebrühe",
+        "1 Stück Bio-Zitrone",
+        "½ TL getrockneter Oregano",
+        "100 g Feta",
+        "2 Scheiben Bauernbrot",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Zwiebel, Möhre und Staudensellerie fein würfeln, Knoblauch in dünne Scheiben schneiden.",
+        "3 EL Olivenöl in einem Topf erhitzen und das Gemüse darin 5 Minuten glasig anschwitzen, Knoblauch die letzte Minute mitbraten.",
+        "Kichererbsen, Rosmarinzweig, Lorbeerblatt und Gemüsebrühe zugeben und aufkochen.",
+        { "text": "Suppe zugedeckt bei mittlerer Hitze 20 Minuten köcheln lassen.", "timer_min": 20 },
+        "Rosmarin und Lorbeer entfernen, etwa ein Drittel der Suppe mit dem Pürierstab grob pürieren, damit sie sämig wird.",
+        "Zitronenschale abreiben, Saft auspressen und beides mit Oregano unterrühren; mit Salz und Pfeffer abschmecken.",
+        "Suppe in Teller füllen, Feta darüberbröseln, mit restlichem Olivenöl beträufeln und mit Brot servieren."
+      ],
+      "tags": ["vegetarisch", "schnell", "Wohlfühlessen"],
+      "ablauf": [
+        "Gemüse würfeln und in Olivenöl anschwitzen",
+        "Kichererbsen und Brühe dazu, aufkochen",
+        "20 min köcheln – Zeit für den Abwasch",
+        "Teilweise pürieren, mit Zitrone abschmecken",
+        "Mit Feta und Brot servieren"
+      ],
+      "utensilien": ["Mittelgroßer Topf mit Deckel", "Pürierstab", "Reibe", "Zitruspresse", "Sieb"],
+      "vorab": []
+    },
+    {
+      "name": "Gnocchi alla romana mit Radicchio-Birnen-Salat",
+      "beschreibung": "Römische Grießtaler, mit Butter und Parmesan goldbraun überbacken – außen knusprig, innen cremig. Dazu ein leicht bitterer Wintersalat mit Birne und Walnüssen.",
+      "kueche": "italienisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 50,
+      "portionen": 2,
+      "zutaten": [
+        "500 ml Milch",
+        "125 g Hartweizengrieß",
+        "40 g Butter",
+        "1 Eigelb",
+        "60 g geriebener Hartkäse (vegetarisch, Parmesan-Art)",
+        "1 Prise Muskatnuss",
+        "1 Kopf Radicchio",
+        "1 Stück Birne",
+        "30 g Walnusskerne",
+        "1 EL Balsamico",
+        "2 EL Olivenöl",
+        "1 TL Honig",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Milch mit ½ TL Salz, Muskat und 10 g Butter aufkochen, Grieß unter Rühren einrieseln lassen und bei kleiner Hitze 5 Minuten zu einem dicken Brei rühren.",
+        "Topf vom Herd nehmen, Eigelb und die Hälfte des Käses unterrühren und den Brei 1 cm dick auf ein mit Backpapier belegtes Blech streichen.",
+        { "text": "Grießmasse 30 Minuten abkühlen und fest werden lassen; in der Zeit den Ofen auf 220 °C Ober-/Unterhitze vorheizen.", "timer_min": 30 },
+        "Mit einem Glas (ca. 6 cm) Taler ausstechen und dachziegelartig in eine gebutterte Auflaufform legen, Reste dazwischen verteilen.",
+        "Restliche Butter schmelzen, über die Taler träufeln und mit dem übrigen Käse bestreuen.",
+        { "text": "Gnocchi 20–25 Minuten goldbraun überbacken.", "timer_min": 20 },
+        "Währenddessen Radicchio in Streifen schneiden, Birne in dünne Spalten, Walnüsse grob hacken; Balsamico, Olivenöl, Honig, Salz und Pfeffer verrühren und alles mischen.",
+        "Gnocchi kurz ruhen lassen und mit dem Salat servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Grießbrei kochen, auf Blech streichen",
+        "30 min abkühlen – Ofen vorheizen",
+        "Taler ausstechen, mit Butter und Käse belegen",
+        "20–25 min überbacken, währenddessen Salat machen"
+      ],
+      "utensilien": ["Topf (ca. 2 l)", "Schneebesen", "Backblech mit Backpapier", "Auflaufform (ca. 20 × 25 cm)", "Trinkglas oder Ausstecher (ca. 6 cm)", "Salatschüssel", "Reibe"],
+      "vorab": ["Backblech mit Backpapier auslegen", "Auflaufform buttern"]
+    }
+  ]
+}

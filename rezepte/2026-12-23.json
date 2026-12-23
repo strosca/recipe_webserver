@@ -1,0 +1,95 @@
+{
+  "datum": "2026-12-23",
+  "rezepte": [
+    {
+      "name": "Ciorbă de perișoare – rumänische Klößchensuppe mit Wurzelgemüse und Dill",
+      "beschreibung": "Säuerlich-frische Wintersuppe mit zarten Reis-Hack-Klößchen, viel Wurzelgemüse und Dill – Rumäniens Lieblingssuppe. Ein Klecks saure Sahne obendrauf macht sie rund.",
+      "kueche": "rumänisch",
+      "typ": "Suppe",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 35,
+      "portionen": 2,
+      "zutaten": [
+        "200 g veganes Hack (oder Rinderhack)",
+        "40 g Rundkornreis (Milch- oder Risottoreis)",
+        "1 EL Paniermehl",
+        "1 Zwiebel",
+        "2 Möhren",
+        "100 g Knollensellerie",
+        "1 Stück Petersilienwurzel (oder Pastinake)",
+        "2 EL Rapsöl",
+        "1 EL Tomatenmark",
+        "1 l Gemüsebrühe",
+        "½ TL Paprikapulver edelsüß",
+        "½ Bund glatte Petersilie",
+        "½ Bund Dill",
+        "2–3 EL Zitronensaft",
+        "4 EL saure Sahne zum Servieren",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Zwiebel fein würfeln und ein Drittel davon für die Klößchen beiseitelegen. Möhren, Sellerie und Petersilienwurzel schälen und in kleine Würfel schneiden.",
+        { "text": "Öl im Topf erhitzen, restliche Zwiebel und Gemüse 5 Minuten andünsten, Tomatenmark kurz mitrösten.", "timer_min": 5 },
+        { "text": "Mit der Brühe aufgießen, aufkochen und 10 Minuten köcheln lassen.", "timer_min": 10 },
+        "Inzwischen Petersilie und Dill hacken. Hack mit ungekochtem Reis, beiseitegelegter Zwiebel, Paniermehl, Paprikapulver, der Hälfte der Kräuter, Salz und Pfeffer verkneten und mit nassen Händen walnussgroße Klößchen formen.",
+        { "text": "Klößchen in die leicht siedende Suppe gleiten lassen und 25 Minuten sanft köcheln, bis der Reis in den Klößchen gar ist.", "timer_min": 25 },
+        "Suppe mit Zitronensaft, Salz und Pfeffer kräftig säuerlich abschmecken, restliche Kräuter einrühren und mit je einem Klecks saurer Sahne servieren."
+      ],
+      "tags": ["vegan-möglich", "Wohlfühlessen"],
+      "ablauf": [
+        "Gemüse würfeln, im Topf andünsten",
+        "Brühe zugießen, 10 min köcheln",
+        "Währenddessen Klößchen kneten und formen",
+        "25 min sanft garen – Zeit zum Aufräumen",
+        "Säuerlich abschmecken, Kräuter rein, servieren"
+      ],
+      "utensilien": ["Großer Topf (ca. 3 l)", "Schüssel zum Kneten", "Schneidebrett und Messer", "Sparschäler"],
+      "vorab": []
+    },
+    {
+      "name": "Schwarzwurzeln in Petersilienrahm mit Salzkartoffeln und Spiegelei",
+      "beschreibung": "Der „Winterspargel“ in cremiger Senf-Petersilien-Soße – nussig, mild und herrlich altmodisch. Dazu Salzkartoffeln und ein Spiegelei mit flüssigem Dotter.",
+      "kueche": "rheinisch",
+      "typ": "Topfgericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 20,
+      "portionen": 2,
+      "zutaten": [
+        "600 g Schwarzwurzeln",
+        "2 EL Essig",
+        "500 g festkochende Kartoffeln",
+        "1 Zwiebel",
+        "1 EL Butter",
+        "1 EL Weizenmehl",
+        "200 ml Gemüsebrühe",
+        "150 ml Sahne",
+        "1 TL mittelscharfer Senf",
+        "1 Prise Muskatnuss",
+        "1 TL Zitronensaft",
+        "½ Bund glatte Petersilie",
+        "1 EL Rapsöl",
+        "2 Eier",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        { "text": "Kartoffeln schälen, halbieren und in Salzwasser aufsetzen; nach dem Aufkochen 20 Minuten garen.", "timer_min": 20 },
+        "Eine Schüssel mit kaltem Wasser und dem Essig füllen. Schwarzwurzeln mit Handschuhen schälen, in 3–4 cm lange Stücke schneiden und sofort ins Essigwasser legen.",
+        { "text": "Schwarzwurzeln abgießen und in einem zweiten Topf in Salzwasser 12 Minuten bissfest garen, dann abgießen.", "timer_min": 12 },
+        { "text": "Währenddessen Zwiebel fein würfeln und in der Butter glasig dünsten, Mehl darüberstäuben und kurz anschwitzen. Mit Brühe und Sahne ablöschen und 5 Minuten sämig köcheln.", "timer_min": 5 },
+        "Schwarzwurzeln in die Soße geben, mit Senf, Muskat, Zitronensaft, Salz und Pfeffer abschmecken und die gehackte Petersilie unterrühren.",
+        { "text": "Öl in einer Pfanne erhitzen und die Eier darin 4 Minuten zu Spiegeleiern braten.", "timer_min": 4 },
+        "Kartoffeln abgießen und mit den Rahm-Schwarzwurzeln und je einem Spiegelei servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Kartoffeln aufsetzen, 20 min garen",
+        "Währenddessen Schwarzwurzeln schälen, ins Essigwasser",
+        "Schwarzwurzeln 12 min kochen, parallel Soße rühren",
+        "Gemüse in die Soße, Spiegeleier braten",
+        "Kartoffeln abgießen, alles anrichten"
+      ],
+      "utensilien": ["2 mittelgroße Töpfe", "Kleiner Topf für die Soße", "Beschichtete Pfanne", "Schüssel für Essigwasser", "Sparschäler", "Einweghandschuhe", "Schneebesen"],
+      "vorab": ["Wasser für Kartoffeln und Schwarzwurzeln aufsetzen"]
+    }
+  ]
+}

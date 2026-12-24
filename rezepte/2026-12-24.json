@@ -1,0 +1,97 @@
+{
+  "datum": "2026-12-24",
+  "rezepte": [
+    {
+      "name": "Kapustnica – slowakische Weihnachtssuppe mit Sauerkraut, Pilzen und Räuchertofu",
+      "beschreibung": "Am Heiligabend kommt in der Slowakei diese säuerlich-rauchige Sauerkrautsuppe auf den Tisch – mit Steinpilzen, Backpflaumen und einem Klecks Schmand. Wärmt von innen und schmeckt nach Feiertag.",
+      "kueche": "slowakisch",
+      "typ": "Suppe",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 35,
+      "portionen": 2,
+      "zutaten": [
+        "10 g getrocknete Steinpilze",
+        "400 g Sauerkraut (Dose oder Beutel)",
+        "150 g braune Champignons",
+        "1 Zwiebel",
+        "2 Zehen Knoblauch",
+        "200 g Räuchertofu",
+        "2 EL Rapsöl",
+        "1 EL Paprikapulver edelsüß",
+        "½ TL geräuchertes Paprikapulver",
+        "1 TL Kümmel",
+        "2 Blatt Lorbeer",
+        "3 Stück Pimentkörner",
+        "4 Stück getrocknete Pflaumen",
+        "700 ml Gemüsebrühe",
+        "100 g Schmand",
+        "Salz, Pfeffer",
+        "2 Scheiben Roggenbrot zum Servieren"
+      ],
+      "schritte": [
+        { "text": "Getrocknete Steinpilze mit 200 ml heißem Wasser übergießen und 15 Minuten einweichen.", "timer_min": 15 },
+        "Inzwischen Zwiebel würfeln, Knoblauch hacken, Champignons in Scheiben und Räuchertofu in kleine Würfel schneiden. Sauerkraut abtropfen lassen und grob durchhacken, Pflaumen klein schneiden.",
+        { "text": "Öl im Topf erhitzen und den Räuchertofu darin 5 Minuten knusprig braten, dann herausnehmen.", "timer_min": 5 },
+        { "text": "Zwiebel und Champignons im Bratfett 5 Minuten anbraten, Knoblauch, beide Paprikasorten und Kümmel kurz mitrösten.", "timer_min": 5 },
+        "Steinpilze aus dem Wasser heben, hacken und mit dem Einweichwasser, Sauerkraut, Pflaumen, Brühe, Lorbeer und Piment in den Topf geben.",
+        { "text": "Suppe aufkochen und 30 Minuten zugedeckt köcheln lassen.", "timer_min": 30 },
+        "Tofu wieder in die Suppe geben, Lorbeer entfernen, mit Salz und Pfeffer abschmecken und mit je einem Klecks Schmand und Roggenbrot servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Steinpilze einweichen, währenddessen alles schneiden",
+        "Räuchertofu knusprig braten, herausnehmen",
+        "Zwiebel und Pilze anbraten, Gewürze rösten",
+        "30 min köcheln – Zeit zum Tischdecken",
+        "Tofu zurück, abschmecken, mit Schmand servieren"
+      ],
+      "utensilien": ["Großer Topf (ca. 3 l) mit Deckel", "Kleine Schüssel zum Einweichen", "Schneidebrett und Messer", "Sieb"],
+      "vorab": ["Wasser für die Steinpilze heiß machen"]
+    },
+    {
+      "name": "Zelenchukov gyuvech – bulgarischer Wintergemüse-Topf aus dem Ofen mit Feta-Ei-Haube",
+      "beschreibung": "Kartoffeln, Möhren und Erbsen schmoren in würziger Tomatensoße mit Bohnenkraut, bis alles weich ist – zum Schluss kommt eine goldene Haube aus Ei, Joghurt und Feta darüber. Bulgarische Hausmannskost, die sich fast von allein macht.",
+      "kueche": "bulgarisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 60,
+      "portionen": 2,
+      "zutaten": [
+        "400 g festkochende Kartoffeln",
+        "2 Möhren",
+        "1 Zwiebel",
+        "2 Zehen Knoblauch",
+        "1 Dose gehackte Tomaten (400 g)",
+        "150 ml Gemüsebrühe",
+        "3 EL Sonnenblumenöl",
+        "1 TL Paprikapulver edelsüß",
+        "1 TL getrocknetes Bohnenkraut",
+        "150 g TK-Erbsen",
+        "2 Eier",
+        "150 g Naturjoghurt",
+        "100 g Feta",
+        "½ Bund glatte Petersilie",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen.",
+        "Kartoffeln und Möhren schälen und in ca. 2 cm große Würfel schneiden, Zwiebel in Streifen und Knoblauch in Scheiben schneiden.",
+        "Gemüse in der Auflaufform mit Tomaten, Brühe, Öl, Paprikapulver, Bohnenkraut, Salz und Pfeffer gut vermischen.",
+        { "text": "Form mit Alufolie abdecken und das Gemüse 35 Minuten im Ofen garen.", "timer_min": 35 },
+        { "text": "Folie abnehmen, Erbsen unterheben und offen 10 Minuten weitergaren. Inzwischen Eier mit Joghurt verquirlen und den Feta hineinbröseln.", "timer_min": 10 },
+        { "text": "Eier-Joghurt-Mischung über das Gemüse gießen und 15 Minuten backen, bis die Haube gestockt und goldbraun ist.", "timer_min": 15 },
+        "Petersilie hacken, über den Gyuvech streuen und direkt aus der Form servieren."
+      ],
+      "tags": ["vegetarisch", "glutenfrei"],
+      "ablauf": [
+        "Ofen vorheizen, Gemüse würfeln",
+        "Alles in die Form, 35 min abgedeckt garen",
+        "Erbsen rein, 10 min – Haube anrühren",
+        "Haube drauf, 15 min backen – Zeit zum Aufräumen",
+        "Petersilie drüber, servieren"
+      ],
+      "utensilien": ["Auflaufform (ca. 20 × 30 cm)", "Alufolie", "Schneidebrett und Messer", "Sparschäler", "Schüssel und Schneebesen"],
+      "vorab": ["Ofen auf 200 °C vorheizen", "Erbsen aus dem Tiefkühler nehmen"]
+    }
+  ]
+}

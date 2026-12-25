@@ -1,0 +1,87 @@
+{
+  "datum": "2026-12-25",
+  "rezepte": [
+    {
+      "name": "Tartiflette – savoyardischer Kartoffelauflauf mit Reblochon und Feldsalat",
+      "beschreibung": "Das Wintergericht aus den französischen Alpen: Kartoffeln und süßliche Weißwein-Zwiebeln unter einer zerlaufenen Reblochon-Haube. Dazu ein knackiger Feldsalat mit Senf-Vinaigrette, genau richtig für einen gemütlichen Feiertag.",
+      "kueche": "savoyardisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 30,
+      "portionen": 2,
+      "zutaten": [
+        "600 g festkochende Kartoffeln",
+        "2 Zwiebeln",
+        "1 EL Butter",
+        "50 ml trockener Weißwein (oder Gemüsebrühe)",
+        "100 ml Sahne",
+        "1 Zehe Knoblauch",
+        "1 Prise Muskatnuss",
+        "½ Stück Reblochon (ca. 225 g; alternativ Raclettekäse)",
+        "75 g Feldsalat",
+        "1 EL Weißweinessig",
+        "1 TL mittelscharfer Senf",
+        "2 EL Rapsöl",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Kartoffeln schälen und in 1 cm dicke Scheiben schneiden.",
+        { "text": "Kartoffelscheiben in kochendem Salzwasser 8 Minuten vorgaren, dann abgießen und ausdampfen lassen.", "timer_min": 8 },
+        { "text": "Währenddessen Zwiebeln in feine Streifen schneiden und in der Butter bei mittlerer Hitze 8 Minuten goldgelb dünsten. Mit dem Weißwein ablöschen und fast vollständig einkochen lassen.", "timer_min": 8 },
+        "Auflaufform mit der halbierten Knoblauchzehe ausreiben. Kartoffeln und Zwiebeln darin mischen, mit Salz, Pfeffer und Muskat würzen und die Sahne darübergießen.",
+        "Reblochon waagerecht halbieren und mit der Rinde nach oben auf die Kartoffeln legen.",
+        { "text": "Tartiflette 20–25 Minuten backen, bis der Käse zerlaufen und goldbraun ist.", "timer_min": 20 },
+        "Inzwischen Feldsalat waschen und trocken schleudern. Essig, Senf, Öl, Salz und Pfeffer verrühren und erst kurz vor dem Servieren über den Salat geben."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Ofen vorheizen, Wasser aufsetzen, Kartoffeln schneiden",
+        "Kartoffeln vorgaren, parallel Zwiebeln dünsten",
+        "Form schichten, Reblochon auflegen",
+        "20–25 min backen – Zeit für den Salat"
+      ],
+      "utensilien": ["Auflaufform (ca. 20 × 25 cm)", "großer Topf", "Pfanne", "Sieb", "Salatschleuder", "Salatschüssel"],
+      "vorab": ["Ofen auf 200 °C vorheizen", "Salzwasser für die Kartoffeln aufsetzen"]
+    },
+    {
+      "name": "Steirische Kürbiscremesuppe mit Kürbiskernöl",
+      "beschreibung": "Samtige Hokkaido-Suppe, wie man sie in der Steiermark isst: mit ein paar Tropfen nussigem Kürbiskernöl und gerösteten Kernen obendrauf. Mit kräftigem Bauernbrot ein wärmendes, leichtes Abendessen.",
+      "kueche": "steirisch",
+      "typ": "Suppe",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 25,
+      "portionen": 2,
+      "zutaten": [
+        "700 g Hokkaido-Kürbis (ca. ½ großer Kürbis)",
+        "1 Zwiebel",
+        "1 Stück mehligkochende Kartoffel (ca. 150 g)",
+        "1 EL Butter",
+        "750 ml Gemüsebrühe",
+        "100 ml Sahne",
+        "1 Prise Muskatnuss",
+        "1 TL Zitronensaft",
+        "2 EL Kürbiskerne",
+        "2 EL Kürbiskernöl",
+        "2 Scheiben Bauernbrot zum Servieren",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Kürbis waschen, entkernen und mit Schale in 2 cm große Würfel schneiden. Zwiebel und Kartoffel schälen und klein würfeln.",
+        { "text": "Butter im Topf schmelzen und die Zwiebel darin 3 Minuten glasig dünsten. Kürbis und Kartoffel zugeben und kurz mitdünsten.", "timer_min": 3 },
+        { "text": "Mit der Brühe aufgießen, aufkochen und zugedeckt 20 Minuten köcheln lassen, bis der Kürbis ganz weich ist.", "timer_min": 20 },
+        { "text": "Währenddessen die Kürbiskerne in einer Pfanne ohne Fett 3 Minuten rösten, bis sie leicht aufpoppen.", "timer_min": 3 },
+        "Sahne zugeben und die Suppe mit dem Pürierstab fein pürieren. Mit Salz, Pfeffer, Muskat und Zitronensaft abschmecken.",
+        "Suppe in Teller füllen, mit Kürbiskernöl beträufeln, mit den gerösteten Kernen bestreuen und mit Bauernbrot servieren."
+      ],
+      "tags": ["vegetarisch", "meal-prep"],
+      "ablauf": [
+        "Kürbis, Zwiebel und Kartoffel würfeln",
+        "Anschwitzen, Brühe dazu",
+        "20 min köcheln – parallel Kerne rösten",
+        "Pürieren, abschmecken, mit Kernöl anrichten"
+      ],
+      "utensilien": ["großer Topf mit Deckel", "kleine Pfanne", "Pürierstab", "großes Messer und Schneidebrett"],
+      "vorab": []
+    }
+  ]
+}

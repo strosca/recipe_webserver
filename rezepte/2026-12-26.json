@@ -1,0 +1,90 @@
+{
+  "datum": "2026-12-26",
+  "rezepte": [
+    {
+      "name": "Musaka od krompira – bosnischer Kartoffel-Hack-Auflauf",
+      "beschreibung": "Die Kartoffel-Moussaka vom Balkan: dünne Kartoffelscheiben und würziges Paprika-Hack, im Ofen mit einer goldenen Eiermilch-Haube überbacken. Mit einem Klecks kühlem Joghurt ein herzhaftes Essen für die Feiertage – ganz ohne Bechamel.",
+      "kueche": "bosnisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 50,
+      "portionen": 2,
+      "zutaten": [
+        "600 g festkochende Kartoffeln",
+        "250 g veganes Hack (oder Rinderhack)",
+        "1 Zwiebel",
+        "1 Zehe Knoblauch",
+        "2 EL Rapsöl",
+        "1 EL Tomatenmark",
+        "1 TL edelsüßes Paprikapulver",
+        "150 ml Gemüsebrühe",
+        "2 Eier",
+        "150 ml Milch",
+        "1 Prise Muskatnuss",
+        "1 TL Butter für die Form",
+        "150 g Naturjoghurt zum Servieren",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen und die Auflaufform mit Butter einfetten. Zwiebel und Knoblauch fein würfeln.",
+        { "text": "Öl in einer Pfanne erhitzen, Hack mit Zwiebel und Knoblauch darin 6–8 Minuten krümelig braten. Tomatenmark und Paprikapulver kurz mitrösten, mit Salz und Pfeffer kräftig würzen.", "timer_min": 6 },
+        "Währenddessen Kartoffeln schälen, in 2–3 mm dünne Scheiben hobeln und leicht salzen.",
+        "Die Hälfte der Kartoffeln dachziegelartig in die Form legen, das Hack darauf verteilen und mit den restlichen Kartoffeln abdecken. Brühe angießen.",
+        { "text": "Form mit Alufolie abdecken und 30 Minuten backen.", "timer_min": 30 },
+        "Eier mit Milch, Muskat und 1 Prise Salz verquirlen. Folie abnehmen und die Eiermilch gleichmäßig über die Kartoffeln gießen.",
+        { "text": "Ohne Folie weitere 15–20 Minuten goldbraun backen, bis die Eiermilch gestockt ist.", "timer_min": 15 },
+        { "text": "Musaka 5 Minuten ruhen lassen, in Stücke schneiden und mit Joghurt servieren.", "timer_min": 5 }
+      ],
+      "tags": ["vegan-möglich", "Wohlfühlessen"],
+      "ablauf": [
+        "Ofen vorheizen, Zwiebel und Knoblauch würfeln",
+        "Hack braten, parallel Kartoffeln hobeln",
+        "Schichten, 30 min abgedeckt backen – Abwasch",
+        "Eiermilch drüber, 15–20 min überbacken",
+        "5 min ruhen lassen, mit Joghurt servieren"
+      ],
+      "utensilien": ["Auflaufform (ca. 20 × 25 cm)", "große Pfanne", "Gemüsehobel", "Schüssel", "Schneebesen", "Alufolie"],
+      "vorab": ["Ofen auf 200 °C vorheizen"]
+    },
+    {
+      "name": "Graupenrisotto mit Wirsing, Bergkäse und Walnüssen",
+      "beschreibung": "Heimische Perlgraupen, gegart wie ein Risotto: cremig, nussig und mit zart gedünstetem Wirsing und würzigem Bergkäse. Ein unkompliziertes Wintergericht aus einem Topf, das schön sättigt.",
+      "kueche": "deutsch",
+      "typ": "Topfgericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 25,
+      "portionen": 2,
+      "zutaten": [
+        "150 g Perlgraupen",
+        "1 Zwiebel",
+        "1 Zehe Knoblauch",
+        "2 EL Butter",
+        "100 ml trockener Weißwein (oder Gemüsebrühe)",
+        "700 ml Gemüsebrühe",
+        "300 g Wirsing (ca. ¼ Kopf)",
+        "2 EL Walnusskerne",
+        "60 g Bergkäse",
+        "1 Prise Muskatnuss",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Brühe in einem kleinen Topf erhitzen. Graupen in einem Sieb kalt abspülen, Zwiebel und Knoblauch fein würfeln.",
+        "1 EL Butter in einem Topf schmelzen, Zwiebel und Knoblauch 2–3 Minuten glasig dünsten, Graupen 1 Minute mitrösten und mit dem Wein ablöschen.",
+        { "text": "Heiße Brühe nach und nach angießen und die Graupen offen bei mittlerer Hitze 30–35 Minuten bissfest köcheln lassen, dabei gelegentlich umrühren.", "timer_min": 30 },
+        "Währenddessen Wirsing vom Strunk befreien und in feine Streifen schneiden, Bergkäse reiben. Walnüsse in einer Pfanne ohne Fett kurz rösten, grob hacken und beiseitestellen.",
+        { "text": "Restliche Butter in der Pfanne schmelzen und den Wirsing darin 5 Minuten dünsten, salzen.", "timer_min": 5 },
+        "Wirsing und die Hälfte des Bergkäses unter die Graupen rühren, mit Muskat, Salz und Pfeffer abschmecken. Mit restlichem Käse und Walnüssen bestreut servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Brühe erhitzen, Zwiebel würfeln, Graupen spülen",
+        "Graupen anschwitzen und ablöschen",
+        "30–35 min köcheln – parallel Wirsing schneiden",
+        "Walnüsse rösten, Wirsing dünsten",
+        "Wirsing und Käse unterrühren, servieren"
+      ],
+      "utensilien": ["mittlerer Topf", "kleiner Topf", "Pfanne", "Sieb", "Reibe", "Kochlöffel"],
+      "vorab": ["Gemüsebrühe erhitzen"]
+    }
+  ]
+}

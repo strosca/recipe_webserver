@@ -1,0 +1,120 @@
+{
+  "datum": "2026-12-27",
+  "rezepte": [
+    {
+      "name": "Galettes complètes – bretonische Buchweizen-Galettes mit Spinat, Käse und Ei",
+      "beschreibung": "Hauchdünne, nussige Buchweizenfladen, gefüllt mit Rahmspinat, geschmolzenem Emmentaler und einem Spiegelei in der Mitte. Dazu ein knackiger Feldsalat – leicht und trotzdem sättigend.",
+      "kueche": "bretonisch",
+      "typ": "Pfannengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 30,
+      "portionen": 2,
+      "zutaten": [
+        "150 g Buchweizenmehl",
+        "350 ml kaltes Wasser",
+        "5 Eier",
+        "½ TL Salz",
+        "1 Zwiebel",
+        "300 g TK-Blattspinat (aufgetaut, gut ausgedrückt)",
+        "3 EL Schmand",
+        "1 Prise Muskatnuss",
+        "120 g geriebener Emmentaler",
+        "2 EL Butter",
+        "100 g Feldsalat",
+        "2 EL Rapsöl",
+        "1 EL Apfelessig",
+        "1 TL Senf",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        {
+          "text": "Buchweizenmehl, Salz, 1 Ei und das Wasser zu einem glatten, dünnflüssigen Teig verrühren und 30 Minuten ruhen lassen.",
+          "timer_min": 30
+        },
+        {
+          "text": "Inzwischen Zwiebel fein würfeln und in 1 TL Butter glasig dünsten. Spinat und Schmand dazugeben, 5 Minuten offen garen und mit Salz, Pfeffer und Muskat würzen.",
+          "timer_min": 5
+        },
+        "Feldsalat waschen und trockenschleudern. Öl, Essig, Senf, Salz und Pfeffer zu einem Dressing verrühren.",
+        "Eine große beschichtete Pfanne (ca. 28 cm) stark erhitzen, dünn mit Butter ausstreichen, eine Kelle Teig hineingeben und durch Schwenken dünn verteilen. 1–2 Minuten backen, bis der Rand sich löst.",
+        {
+          "text": "Hitze reduzieren, ein Viertel von Käse und Spinat auf die Galette geben, in die Mitte ein Ei aufschlagen. Deckel auflegen und 3–4 Minuten garen, bis das Eiweiß gestockt ist.",
+          "timer_min": 3
+        },
+        "Die Ränder zu einem Quadrat einschlagen, sodass das Eigelb sichtbar bleibt, warm stellen und auf dieselbe Weise 3 weitere Galettes backen. Mit dem angemachten Feldsalat servieren."
+      ],
+      "tags": ["vegetarisch", "glutenfrei"],
+      "ablauf": [
+        "Teig anrühren, 30 min ruhen lassen",
+        "Währenddessen Spinatfüllung und Salatdressing machen",
+        "Galettes nacheinander backen und füllen",
+        "Ränder einschlagen, mit Feldsalat servieren"
+      ],
+      "utensilien": [
+        "Große beschichtete Pfanne (ca. 28 cm) mit Deckel",
+        "Kleiner Topf oder Pfanne für den Spinat",
+        "Rührschüssel mit Schneebesen",
+        "Schöpfkelle",
+        "Salatschleuder",
+        "Reibe"
+      ],
+      "vorab": ["Spinat rechtzeitig auftauen lassen", "Backofen auf 80 °C zum Warmhalten einschalten"]
+    },
+    {
+      "name": "Spruitjesgratin – flämischer Rosenkohl-Kartoffel-Auflauf mit Käsesauce",
+      "beschreibung": "Rosenkohl ist in Belgien zu Hause: Hier wird er mit Kartoffeln in eine würzige Senf-Käse-Béchamel gebettet und goldbraun überbacken. Ein echtes Winter-Wohlfühlessen.",
+      "kueche": "belgisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 30,
+      "portionen": 2,
+      "zutaten": [
+        "500 g Rosenkohl",
+        "400 g festkochende Kartoffeln",
+        "30 g Butter",
+        "25 g Weizenmehl",
+        "400 ml Milch",
+        "1 TL mittelscharfer Senf",
+        "1 Prise Muskatnuss",
+        "120 g mittelalter Gouda (gerieben)",
+        "2 EL Paniermehl",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen und einen großen Topf Salzwasser aufsetzen.",
+        "Kartoffeln schälen und in ca. 1 cm dicke Scheiben schneiden. Rosenkohl putzen, den Strunk kreuzweise einschneiden und große Röschen halbieren.",
+        {
+          "text": "Kartoffeln ins kochende Salzwasser geben, nach 4 Minuten den Rosenkohl dazugeben und alles weitere 5 Minuten garen. Abgießen und in die gefettete Auflaufform füllen.",
+          "timer_min": 9
+        },
+        {
+          "text": "Für die Sauce Butter im Topf schmelzen, Mehl darin kurz anschwitzen, Milch nach und nach einrühren und 5 Minuten unter Rühren leise köcheln lassen.",
+          "timer_min": 5
+        },
+        "Sauce vom Herd nehmen, Senf und die Hälfte des Käses einrühren und mit Salz, Pfeffer und Muskat abschmecken. Gleichmäßig über das Gemüse gießen.",
+        "Restlichen Käse mit dem Paniermehl mischen und darüberstreuen.",
+        {
+          "text": "Gratin 20–25 Minuten goldbraun überbacken.",
+          "timer_min": 20
+        }
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Ofen vorheizen, Salzwasser aufsetzen",
+        "Kartoffeln und Rosenkohl schneiden, kurz vorgaren",
+        "Währenddessen Senf-Käse-Béchamel rühren",
+        "Gemüse in die Form, Sauce und Käse darüber",
+        "20–25 min backen – Zeit für den Abwasch"
+      ],
+      "utensilien": [
+        "Auflaufform (ca. 20 × 30 cm)",
+        "Großer Topf",
+        "Mittlerer Topf für die Sauce",
+        "Schneebesen",
+        "Sieb",
+        "Reibe"
+      ],
+      "vorab": ["Ofen auf 200 °C vorheizen", "Salzwasser aufsetzen"]
+    }
+  ]
+}

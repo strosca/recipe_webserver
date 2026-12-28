@@ -1,0 +1,90 @@
+{
+  "datum": "2026-12-28",
+  "rezepte": [
+    {
+      "name": "Kulisch – ukrainischer Hirse-Kartoffel-Eintopf mit Röstzwiebeln und Dill",
+      "beschreibung": "Der sämige Eintopf der ukrainischen Kosaken: Hirse und Kartoffeln köcheln zu einer dicken, wärmenden Suppe, obendrauf knusprige Röstzwiebeln, Räuchertofu und ein Klecks Schmand mit Dill.",
+      "kueche": "ukrainisch",
+      "typ": "Eintopf",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 25,
+      "portionen": 2,
+      "zutaten": [
+        "120 g Hirse",
+        "300 g festkochende Kartoffeln",
+        "2 Zwiebeln",
+        "1 Möhre",
+        "2 Zehen Knoblauch",
+        "3 EL Rapsöl",
+        "1 TL edelsüßes Paprikapulver",
+        "1 l Gemüsebrühe",
+        "1 Blatt Lorbeer",
+        "100 g Räuchertofu",
+        "½ Bund Dill",
+        "100 g Schmand",
+        "Salz, Pfeffer",
+        "2 Scheiben Roggenbrot zum Servieren"
+      ],
+      "schritte": [
+        "Hirse in einem Sieb gründlich heiß abspülen. Kartoffeln schälen und in 1,5 cm große Würfel schneiden, Möhre und 1 Zwiebel fein würfeln.",
+        "1 EL Öl in einem Topf erhitzen, Zwiebel- und Möhrenwürfel 3 Minuten anschwitzen, Paprikapulver kurz mitrösten.",
+        { "text": "Brühe, Kartoffeln, Hirse und Lorbeer zugeben, aufkochen und zugedeckt bei kleiner Hitze 20–25 Minuten köcheln lassen, gelegentlich umrühren.", "timer_min": 20 },
+        "Währenddessen die zweite Zwiebel in Halbringe schneiden, Räuchertofu klein würfeln und Knoblauch fein hacken. Dill hacken.",
+        { "text": "Restliches Öl in einer Pfanne erhitzen, Zwiebelringe und Tofu 8–10 Minuten knusprig braten, Knoblauch in der letzten Minute dazugeben.", "timer_min": 8 },
+        "Lorbeer aus dem Eintopf nehmen, mit Salz und Pfeffer abschmecken. Ist er zu dick, etwas heißes Wasser einrühren – er soll sämig wie ein dicker Brei sein.",
+        "Kulisch in Teller füllen, Röstzwiebeln mit Tofu darauf verteilen, mit Schmand und Dill toppen und mit Roggenbrot servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Hirse spülen, Gemüse schneiden",
+        "Zwiebel und Möhre anschwitzen, aufgießen",
+        "20–25 min köcheln – währenddessen Röstzwiebeln braten",
+        "Abschmecken, mit Schmand und Dill servieren"
+      ],
+      "utensilien": ["Großer Topf (ca. 3 l)", "Pfanne", "Feines Sieb", "Schneidebrett und Messer"],
+      "vorab": []
+    },
+    {
+      "name": "Arroz de tomate – portugiesischer Tomatenreis mit Paprika und Spiegelei",
+      "beschreibung": "Portugiesisches Alltagsessen: saftig-cremiger Reis, der in Tomaten, Paprika und Knoblauch gart, dazu ein Spiegelei mit flüssigem Eigelb und viel Petersilie.",
+      "kueche": "portugiesisch",
+      "typ": "Reisgericht",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 20,
+      "portionen": 2,
+      "zutaten": [
+        "150 g Rundkornreis (Risottoreis)",
+        "1 Zwiebel",
+        "2 Zehen Knoblauch",
+        "1 rote Paprika",
+        "4 EL Olivenöl",
+        "1 EL Tomatenmark",
+        "1 TL edelsüßes Paprikapulver",
+        "1 Dose gehackte Tomaten (400 g)",
+        "1 Blatt Lorbeer",
+        "500 ml Gemüsebrühe",
+        "4 Eier",
+        "½ Bund glatte Petersilie",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Zwiebel und Knoblauch fein würfeln, Paprika entkernen und in 1 cm große Würfel schneiden.",
+        { "text": "2 EL Olivenöl in einem Schmortopf erhitzen, Zwiebel und Paprika 5 Minuten anschwitzen. Knoblauch, Tomatenmark und Paprikapulver 1 Minute mitrösten.", "timer_min": 5 },
+        "Reis zugeben und 1 Minute unter Rühren glasig werden lassen. Tomaten, Lorbeer und 400 ml Brühe angießen, salzen und aufkochen.",
+        { "text": "Zugedeckt bei kleiner Hitze 18–20 Minuten garen, ab und zu umrühren und bei Bedarf restliche Brühe nachgießen – der Reis soll saftig und leicht suppig bleiben.", "timer_min": 18 },
+        "Währenddessen Petersilie grob hacken.",
+        { "text": "In den letzten Minuten restliches Olivenöl in einer Pfanne erhitzen und die Eier 4–5 Minuten zu Spiegeleiern braten, salzen und pfeffern.", "timer_min": 4 },
+        "Lorbeer entfernen, Reis mit Salz und Pfeffer abschmecken, Petersilie unterheben und mit den Spiegeleiern servieren."
+      ],
+      "tags": ["vegetarisch", "glutenfrei"],
+      "ablauf": [
+        "Zwiebel, Knoblauch, Paprika schneiden",
+        "Gemüse anschwitzen, Reis und Tomaten zugeben",
+        "18–20 min garen – Zeit für Petersilie und Abwasch",
+        "Spiegeleier braten, Reis abschmecken, servieren"
+      ],
+      "utensilien": ["Schmortopf oder breiter Topf mit Deckel", "Beschichtete Pfanne", "Schneidebrett und Messer"],
+      "vorab": ["Gemüsebrühe heiß bereitstellen"]
+    }
+  ]
+}

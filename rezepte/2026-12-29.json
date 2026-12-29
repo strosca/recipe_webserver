@@ -1,0 +1,96 @@
+{
+  "datum": "2026-12-29",
+  "rezepte": [
+    {
+      "name": "Schtschi – russische Weißkohlsuppe mit Schmand und Dill",
+      "beschreibung": "Die klassische russische Kohlsuppe aus frischem Weißkohl, Kartoffeln und Möhren – mild-säuerlich, wärmend und mit einem Klecks Schmand und viel Dill serviert.",
+      "kueche": "russisch",
+      "typ": "Suppe",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 30,
+      "portionen": 2,
+      "zutaten": [
+        "400 g Weißkohl (ca. ¼ Kopf)",
+        "2 Stück festkochende Kartoffeln (ca. 250 g)",
+        "1 Zwiebel",
+        "1 Möhre",
+        "1 Zehe Knoblauch",
+        "2 EL Rapsöl",
+        "1 EL Tomatenmark",
+        "1 Dose gehackte Tomaten (400 g)",
+        "800 ml Gemüsebrühe",
+        "2 Stück Lorbeerblätter",
+        "1 TL Zitronensaft",
+        "100 g Schmand",
+        "½ Bund Dill",
+        "2 Scheiben Roggenbrot zum Servieren",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Zwiebel würfeln, Möhre grob raspeln, Knoblauch fein hacken. Weißkohl vom Strunk befreien und in feine Streifen schneiden. Kartoffeln schälen und in 1–2 cm große Würfel schneiden.",
+        { "text": "Öl in einem großen Topf erhitzen, Zwiebel und Möhre darin 5 Minuten anschwitzen. Knoblauch und Tomatenmark zugeben und 1 Minute mitrösten.", "timer_min": 5 },
+        { "text": "Weißkohl zugeben und unter Rühren 3–4 Minuten anbraten, bis er etwas zusammenfällt.", "timer_min": 3 },
+        "Gehackte Tomaten, Gemüsebrühe, Kartoffeln und Lorbeerblätter zugeben und alles aufkochen.",
+        { "text": "Suppe zugedeckt bei mittlerer Hitze 25–30 Minuten köcheln lassen, bis Kohl und Kartoffeln weich sind.", "timer_min": 25 },
+        "Lorbeerblätter entfernen, Suppe mit Salz, Pfeffer und Zitronensaft abschmecken. Dill hacken.",
+        "Schtschi in Teller füllen, mit je einem Klecks Schmand und reichlich Dill bestreuen und mit Roggenbrot servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen", "meal-prep"],
+      "ablauf": [
+        "Gemüse schneiden, Kohl in Streifen",
+        "Zwiebel, Möhre und Kohl anbraten",
+        "Brühe, Tomaten, Kartoffeln aufgießen",
+        "25–30 min köcheln – Zeit für den Abwasch",
+        "Abschmecken, mit Schmand und Dill servieren"
+      ],
+      "utensilien": ["Großer Topf (ca. 3 l) mit Deckel", "Schneidebrett und großes Messer", "Reibe", "Kochlöffel"],
+      "vorab": []
+    },
+    {
+      "name": "Schweizer Käseschnitten mit Champignons und Feldsalat",
+      "beschreibung": "Knusprige Brotscheiben mit Weißwein beträufelt, mit Champignons und würzigem Gruyère überbacken und mit Spiegelei gekrönt – dazu ein frischer Feldsalat mit Birne.",
+      "kueche": "schweizerisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 15,
+      "portionen": 2,
+      "zutaten": [
+        "4 Scheiben Bauernbrot (ca. 1,5 cm dick, gerne vom Vortag)",
+        "4 EL trockener Weißwein (oder Gemüsebrühe)",
+        "200 g braune Champignons",
+        "1 Zwiebel",
+        "1 EL Butter",
+        "150 g Gruyère (oder Bergkäse)",
+        "1 TL Senf",
+        "2 Eier",
+        "1 EL Rapsöl",
+        "1 Prise Paprikapulver (edelsüß)",
+        "100 g Feldsalat",
+        "1 Stück Birne",
+        "1 EL Weißweinessig",
+        "2 EL Olivenöl",
+        "1 TL Honig",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Brotscheiben nebeneinander in eine Auflaufform oder auf ein Blech mit Backpapier legen und mit dem Weißwein beträufeln.",
+        { "text": "Zwiebel fein würfeln, Champignons in Scheiben schneiden. Butter in einer Pfanne erhitzen, beides darin 5 Minuten braten, bis die Flüssigkeit verdampft ist. Mit Salz und Pfeffer würzen.", "timer_min": 5 },
+        "Käse grob reiben. Brote dünn mit Senf bestreichen, Pilzmischung darauf verteilen und mit dem Käse bedecken.",
+        { "text": "Käseschnitten 12–15 Minuten im Ofen überbacken, bis der Käse goldbraun blubbert.", "timer_min": 12 },
+        "Währenddessen Feldsalat waschen und trocken schleudern, Birne in dünne Spalten schneiden. Essig, Olivenöl, Honig, Salz und Pfeffer zu einem Dressing verrühren.",
+        { "text": "Rapsöl in der Pfanne erhitzen und die Eier darin bei mittlerer Hitze 3–4 Minuten zu Spiegeleiern braten.", "timer_min": 3 },
+        "Je ein Spiegelei auf die Käseschnitten setzen, mit Paprikapulver bestäuben. Salat mit Birne und Dressing mischen und dazu servieren."
+      ],
+      "tags": ["vegetarisch", "schnell", "Wohlfühlessen"],
+      "ablauf": [
+        "Ofen vorheizen, Brot mit Wein beträufeln",
+        "Pilze und Zwiebel anbraten, Käse reiben",
+        "Brote belegen, 12–15 min überbacken",
+        "Währenddessen Salat und Dressing machen",
+        "Spiegeleier braten, alles anrichten"
+      ],
+      "utensilien": ["Auflaufform (ca. 20 × 30 cm) oder Backblech mit Backpapier", "Große Pfanne", "Reibe", "Salatschüssel", "Salatschleuder"],
+      "vorab": ["Ofen auf 220 °C vorheizen"]
+    }
+  ]
+}

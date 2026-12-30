@@ -1,0 +1,88 @@
+{
+  "datum": "2026-12-30",
+  "rezepte": [
+    {
+      "name": "Anglesey Eggs – walisischer Lauch-Kartoffel-Auflauf mit Eiern und Käsesauce",
+      "beschreibung": "Ein Klassiker von der Insel Anglesey: cremiges Kartoffelpüree mit gedünstetem Lauch, halbierte Eier und eine Cheddar-Sauce, die im Ofen goldbraun überbacken wird. Einfaches Winteressen, das richtig satt und glücklich macht.",
+      "kueche": "walisisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 35,
+      "portionen": 2,
+      "zutaten": [
+        "600 g mehligkochende Kartoffeln",
+        "2 Stangen Lauch",
+        "4 Eier",
+        "30 g Butter",
+        "2 EL Mehl",
+        "350 ml Milch",
+        "100 g kräftiger Cheddar (oder Bergkäse)",
+        "1 TL mittelscharfer Senf",
+        "1 Prise Muskatnuss",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Kartoffeln schälen und in grobe Stücke schneiden, Käse reiben.",
+        { "text": "Kartoffeln in Salzwasser 15–18 Minuten weich kochen. Gleichzeitig die Eier in einem zweiten Topf 9 Minuten hart kochen, abschrecken und pellen.", "timer_min": 15 },
+        { "text": "Lauch putzen, waschen, in feine Ringe schneiden und in 10 g Butter bei mittlerer Hitze 5–6 Minuten weich dünsten, salzen.", "timer_min": 5 },
+        "Kartoffeln abgießen, mit 50 ml Milch zerstampfen, den Lauch unterheben, mit Salz und Pfeffer abschmecken und das Püree als Rand in die Auflaufform streichen.",
+        { "text": "Für die Sauce 20 g Butter schmelzen, Mehl 1 Minute anschwitzen, 300 ml Milch nach und nach einrühren und 3 Minuten unter Rühren köcheln. Zwei Drittel des Käses, Senf, Muskat, Salz und Pfeffer unterrühren.", "timer_min": 3 },
+        "Eier halbieren und mit der Schnittfläche nach oben in die Mitte der Form setzen. Käsesauce darübergießen und mit dem restlichen Käse bestreuen.",
+        { "text": "Im Ofen 15–20 Minuten goldbraun überbacken und kurz ruhen lassen.", "timer_min": 15 }
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Ofen vorheizen, Kartoffeln und Eier kochen",
+        "Währenddessen Lauch in Butter dünsten",
+        "Püree stampfen, Käsesauce rühren",
+        "Form schichten: Püree, Eier, Sauce",
+        "15–20 min überbacken – Zeit zum Aufräumen"
+      ],
+      "utensilien": ["Auflaufform (ca. 20 × 25 cm)", "2 Töpfe", "Kleiner Topf für die Sauce", "Pfanne", "Kartoffelstampfer", "Schneebesen", "Reibe"],
+      "vorab": ["Ofen auf 200 °C vorheizen", "Wasser für Kartoffeln und Eier aufsetzen"]
+    },
+    {
+      "name": "Květáková polévka – tschechische Blumenkohlsuppe mit Butter-Croutons",
+      "beschreibung": "Die cremige Blumenkohlsuppe aus der tschechischen Alltagsküche: mit Mehlschwitze gebunden, mit Muskat und Petersilie abgeschmeckt und mit knusprigen Butter-Croutons serviert. Mild, wärmend und schnell gemacht.",
+      "kueche": "tschechisch",
+      "typ": "Suppe",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 25,
+      "portionen": 2,
+      "zutaten": [
+        "1 Kopf Blumenkohl (ca. 600 g)",
+        "2 Stück festkochende Kartoffeln (ca. 250 g)",
+        "1 Zwiebel",
+        "1 Möhre",
+        "45 g Butter",
+        "2 EL Mehl",
+        "1 l Gemüsebrühe",
+        "1 Blatt Lorbeer",
+        "100 ml Sahne",
+        "1 Prise Muskatnuss",
+        "½ Bund glatte Petersilie",
+        "3 Scheiben Mischbrot",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Zwiebel fein würfeln, Möhre und Kartoffeln schälen und in 1 cm große Würfel schneiden. Blumenkohl in kleine Röschen teilen, den zarten Strunk fein würfeln.",
+        { "text": "30 g Butter in einem großen Topf schmelzen, Zwiebel darin 3 Minuten glasig dünsten, dann das Mehl einstreuen und 1 Minute hell anschwitzen.", "timer_min": 3 },
+        "Gemüsebrühe nach und nach mit dem Schneebesen einrühren, sodass keine Klümpchen entstehen. Möhre, Kartoffeln, Blumenkohlstrunk und Lorbeer zugeben und aufkochen.",
+        { "text": "Suppe zugedeckt 10 Minuten köcheln lassen.", "timer_min": 10 },
+        { "text": "Blumenkohlröschen zugeben und weitere 10–12 Minuten köcheln, bis alles weich ist.", "timer_min": 10 },
+        { "text": "Währenddessen Brot würfeln und in der übrigen Butter in einer Pfanne 4–5 Minuten goldbraun rösten. Petersilie hacken.", "timer_min": 4 },
+        "Lorbeer entfernen, Sahne einrühren, mit Salz, Pfeffer und Muskat abschmecken. Suppe mit Petersilie und Croutons servieren."
+      ],
+      "tags": ["vegetarisch", "schnell", "Wohlfühlessen"],
+      "ablauf": [
+        "Gemüse schneiden, Blumenkohl in Röschen",
+        "Zwiebel und Mehlschwitze anschwitzen",
+        "Brühe aufgießen, 10 min köcheln",
+        "Röschen rein, 10 min – währenddessen Croutons",
+        "Mit Sahne abschmecken und servieren"
+      ],
+      "utensilien": ["Großer Topf (ca. 3 l) mit Deckel", "Pfanne", "Schneebesen", "Schneidebrett und Messer", "Sparschäler"],
+      "vorab": []
+    }
+  ]
+}

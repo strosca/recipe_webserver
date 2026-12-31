@@ -1,0 +1,95 @@
+{
+  "datum": "2026-12-31",
+  "rezepte": [
+    {
+      "name": "Ribollita – toskanischer Brot-Bohnen-Eintopf mit Grünkohl",
+      "beschreibung": "Der Wintereintopf der toskanischen Bauernküche: weiße Bohnen, Grünkohl und Tomaten köcheln langsam, altbackenes Brot macht alles herrlich sämig. Mit einem kräftigen Schuss Olivenöl serviert.",
+      "kueche": "italienisch",
+      "typ": "Eintopf",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 35,
+      "portionen": 2,
+      "zutaten": [
+        "1 Dose weiße Bohnen (Cannellini, 400 g, abgetropft)",
+        "200 g Grünkohl (frisch, geputzt, aus dem Beutel)",
+        "1 Zwiebel",
+        "1 Möhre",
+        "1 Stange Staudensellerie",
+        "2 Zehen Knoblauch",
+        "3 EL Olivenöl",
+        "1 Dose stückige Tomaten (400 g)",
+        "600 ml Gemüsebrühe",
+        "1 Zweig Rosmarin",
+        "½ TL getrockneter Thymian",
+        "1 Prise Chiliflocken",
+        "120 g altbackenes Weißbrot oder Ciabatta (ca. 3 Scheiben)",
+        "30 g vegetarischer Hartkäse (Parmesan-Art), gerieben",
+        "Salz, Pfeffer",
+        "Olivenöl zum Servieren"
+      ],
+      "schritte": [
+        "Zwiebel, Möhre und Staudensellerie fein würfeln, Knoblauch hacken. Grünkohl von harten Stielen befreien und grob hacken.",
+        { "text": "Olivenöl in einem großen Topf erhitzen, Zwiebel, Möhre, Sellerie, Knoblauch und Rosmarinzweig darin 5 Minuten glasig dünsten.", "timer_min": 5 },
+        "Tomaten, Brühe, Thymian und Chiliflocken zugeben. Die Hälfte der Bohnen mit einer Gabel grob zerdrücken, mit den übrigen Bohnen in den Topf geben und aufkochen.",
+        { "text": "Grünkohl unterrühren und alles zugedeckt bei mittlerer Hitze 25 Minuten köcheln lassen.", "timer_min": 25 },
+        { "text": "Brot in Stücke zupfen, unterrühren und den Eintopf ohne Deckel bei kleiner Hitze 10 Minuten sämig ziehen lassen. Rosmarinzweig entfernen.", "timer_min": 10 },
+        "Mit Salz und Pfeffer abschmecken, in tiefe Teller füllen, mit Olivenöl beträufeln und mit Hartkäse bestreuen."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen", "meal-prep"],
+      "ablauf": [
+        "Gemüse würfeln, Grünkohl hacken",
+        "Gemüse andünsten, Bohnen und Tomaten zugeben",
+        "25 min köcheln – Zeit zum Aufräumen",
+        "Brot einrühren, 10 min sämig ziehen",
+        "Abschmecken, mit Öl und Käse servieren"
+      ],
+      "utensilien": ["Großer Topf mit Deckel (ca. 3 l)", "Schneidebrett", "Kochmesser", "Gabel", "Dosenöffner", "Reibe"],
+      "vorab": []
+    },
+    {
+      "name": "Lausitzer Ofenkartoffeln mit Leinöl-Kräuterquark und Honigmöhren",
+      "beschreibung": "Ostdeutscher Klassiker, aus dem Ofen statt aus dem Topf: knusprige Kümmel-Kartoffelhälften und süße Ofenmöhren mit einem frischen Kräuterquark, verfeinert mit nussigem Leinöl.",
+      "kueche": "lausitzisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 35,
+      "portionen": 2,
+      "zutaten": [
+        "800 g festkochende Kartoffeln (mittelgroß)",
+        "4 Stück Möhren (ca. 400 g)",
+        "1 rote Zwiebel",
+        "3 EL Rapsöl",
+        "1 TL Kümmel (ganz)",
+        "½ TL Paprikapulver edelsüß",
+        "1 TL Honig",
+        "250 g Speisequark (20 % Fett)",
+        "100 g Naturjoghurt",
+        "2 EL Leinöl",
+        "1 Zehe Knoblauch",
+        "1 TL Zitronensaft",
+        "1 Bund Schnittlauch",
+        "½ Bund Petersilie",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Ofen auf 220 °C Ober-/Unterhitze vorheizen und ein Backblech mit Backpapier belegen.",
+        "Kartoffeln gründlich waschen und längs halbieren. Möhren schälen und schräg in 1 cm dicke Stücke schneiden, Zwiebel in Spalten schneiden.",
+        "Kartoffeln, Möhren und Zwiebel mit Rapsöl, Kümmel, Paprikapulver und 1 TL Salz mischen. Kartoffeln mit der Schnittfläche nach unten aufs Blech legen, Möhren und Zwiebeln dazwischen verteilen.",
+        { "text": "Auf mittlerer Schiene 25 Minuten backen.", "timer_min": 25 },
+        { "text": "Möhren und Zwiebeln mit Honig beträufeln, kurz durchschwenken und alles weitere 10–15 Minuten backen, bis die Kartoffeln unten goldbraun und weich sind.", "timer_min": 10 },
+        "Währenddessen Quark, Joghurt, Leinöl, gepressten Knoblauch und Zitronensaft glatt rühren. Schnittlauch und Petersilie fein schneiden, unterheben und mit Salz und Pfeffer abschmecken.",
+        "Ofenkartoffeln und Honigmöhren mit dem Kräuterquark servieren."
+      ],
+      "tags": ["vegetarisch", "glutenfrei"],
+      "ablauf": [
+        "Ofen vorheizen, Kartoffeln und Möhren schneiden",
+        "Würzen, aufs Blech, 25 min backen",
+        "Honig über die Möhren, 10–15 min backen",
+        "Währenddessen Kräuterquark rühren",
+        "Anrichten und servieren"
+      ],
+      "utensilien": ["Backblech mit Backpapier", "Große Schüssel", "Kleine Schüssel für den Quark", "Schneidebrett", "Kochmesser", "Sparschäler", "Knoblauchpresse"],
+      "vorab": ["Ofen auf 220 °C vorheizen"]
+    }
+  ]
+}

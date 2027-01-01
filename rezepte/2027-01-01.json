@@ -1,0 +1,82 @@
+{
+  "datum": "2027-01-01",
+  "rezepte": [
+    {
+      "name": "Sopa de ajo – kastilische Knoblauchsuppe mit Brot und pochiertem Ei",
+      "beschreibung": "Goldbraun gerösteter Knoblauch, knuspriges Brot und mildes Paprikaaroma in heißer Brühe, gekrönt von einem weichen Ei. Das spanische Winter-Seelenfutter schlechthin – perfekt für einen ruhigen Neujahrstag.",
+      "kueche": "spanisch",
+      "typ": "Suppe",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 14,
+      "portionen": 2,
+      "zutaten": [
+        "6 Zehen Knoblauch",
+        "100 g altbackenes Weißbrot (z. B. Baguette)",
+        "3 EL Olivenöl",
+        "1 TL Paprikapulver edelsüß",
+        "½ TL geräuchertes Paprikapulver",
+        "800 ml Gemüsebrühe",
+        "2 Eier",
+        "½ Bund glatte Petersilie",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Brot in 1–2 cm große Würfel schneiden, Knoblauch schälen und in dünne Scheiben schneiden, Petersilie hacken.",
+        "Olivenöl in einem Topf erhitzen und den Knoblauch bei mittlerer Hitze etwa 2 Minuten goldgelb anschwitzen.",
+        "Brotwürfel dazugeben und unter Rühren 2–3 Minuten rundum anrösten.",
+        "Topf kurz vom Herd ziehen, beide Paprikasorten einrühren und sofort mit der Brühe ablöschen, damit der Paprika nicht bitter wird.",
+        { "text": "Suppe aufkochen und 10 Minuten leise köcheln lassen, bis das Brot leicht zerfällt. Mit Salz und Pfeffer abschmecken.", "timer_min": 10 },
+        { "text": "Eier einzeln in eine Tasse schlagen, in die leise siedende Suppe gleiten lassen und mit Deckel 4 Minuten ziehen lassen.", "timer_min": 4 },
+        "Suppe mit je einem Ei in tiefe Teller schöpfen und mit Petersilie bestreuen."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Brot würfeln, Knoblauch und Petersilie schneiden",
+        "Knoblauch und Brot im Öl rösten",
+        "Paprika einrühren, mit Brühe ablöschen",
+        "10 min köcheln – Zeit zum Tischdecken",
+        "Eier 4 min in der Suppe pochieren"
+      ],
+      "utensilien": ["Mittlerer Topf mit Deckel (ca. 2 l)", "Brotmesser", "Schneidebrett", "Kleine Tasse", "Schöpfkelle"],
+      "vorab": []
+    },
+    {
+      "name": "Makaronia me halloumi – zypriotische Brühe-Spaghetti mit Halloumi und Minze",
+      "beschreibung": "Auf Zypern werden die Spaghetti direkt in Brühe gekocht und dann mit Minzbutter und reichlich geriebenem Halloumi geschwenkt – salzig, würzig und in 25 Minuten fertig. Eine frische Möhren-Zitronen-Rohkost bringt Farbe auf den Teller.",
+      "kueche": "zypriotisch",
+      "typ": "Pasta",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 9,
+      "portionen": 2,
+      "zutaten": [
+        "200 g dicke Spaghetti",
+        "1 l Gemüsebrühe",
+        "150 g Halloumi",
+        "2 EL Butter",
+        "2 TL getrocknete Minze",
+        "3 Stück Möhren",
+        "1 Stück Zitrone",
+        "1 EL Olivenöl",
+        "1 Handvoll glatte Petersilie",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        "Gemüsebrühe in einem großen Topf zum Kochen bringen.",
+        "Möhren schälen und grob raspeln, mit Saft der halben Zitrone, Olivenöl, gehackter Petersilie und einer Prise Salz mischen. Halloumi grob reiben.",
+        { "text": "Spaghetti in der kochenden Brühe 9–11 Minuten bissfest garen, dabei gelegentlich umrühren.", "timer_min": 9 },
+        "Währenddessen Butter in einer großen Pfanne schmelzen und leicht bräunen lassen, dann die Minze einrühren und die Pfanne vom Herd nehmen.",
+        "Spaghetti abgießen, dabei eine Tasse Brühe auffangen. Nudeln mit 3–4 EL Brühe in der Minzbutter schwenken.",
+        "Zwei Drittel des Halloumis unterheben, den Rest darüberstreuen, mit Pfeffer und etwas Zitronensaft abschmecken und mit der Möhrenrohkost servieren."
+      ],
+      "tags": ["vegetarisch", "schnell"],
+      "ablauf": [
+        "Brühe aufsetzen, währenddessen Möhren raspeln",
+        "Halloumi reiben, Rohkost anmachen",
+        "Spaghetti 9 min in Brühe kochen, Minzbutter bräunen",
+        "Nudeln in Minzbutter schwenken, Halloumi unterheben"
+      ],
+      "utensilien": ["Großer Topf (ca. 3 l)", "Große Pfanne", "Reibe", "Sieb", "Salatschüssel", "Zitruspresse"],
+      "vorab": ["Gemüsebrühe aufsetzen"]
+    }
+  ]
+}

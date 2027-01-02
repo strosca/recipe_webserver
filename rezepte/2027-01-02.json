@@ -1,0 +1,94 @@
+{
+  "datum": "2027-01-02",
+  "rezepte": [
+    {
+      "name": "Tojáspaprikás – ungarisches Eier-Paprikasch mit Reis",
+      "beschreibung": "Hart gekochte Eier in einer samtigen Paprika-Sauerrahm-Soße – ungarische Hausmannskost, die wärmt und in einer halben Stunde auf dem Tisch steht.",
+      "kueche": "ungarisch",
+      "typ": "Topfgericht",
+      "zeit_aktiv_min": 15,
+      "zeit_passiv_min": 18,
+      "portionen": 2,
+      "zutaten": [
+        "150 g Langkornreis",
+        "300 ml Wasser (für den Reis)",
+        "5 Eier",
+        "1 große Zwiebel",
+        "1 Zehe Knoblauch",
+        "1 EL Butter",
+        "1 EL Rapsöl",
+        "1 EL Paprikapulver edelsüß",
+        "½ TL Paprikapulver rosenscharf",
+        "1 EL Tomatenmark",
+        "1 EL Weizenmehl",
+        "300 ml Gemüsebrühe",
+        "150 g Schmand (oder saure Sahne)",
+        "½ Bund Petersilie",
+        "Salz, Pfeffer"
+      ],
+      "schritte": [
+        { "text": "Reis mit 300 ml Wasser und einer Prise Salz aufkochen, dann zugedeckt bei kleiner Hitze 18 Minuten quellen lassen.", "timer_min": 18 },
+        { "text": "Eier in kochendes Wasser geben und 9 Minuten hart kochen, dann kalt abschrecken.", "timer_min": 9 },
+        "Währenddessen Zwiebel fein würfeln und Knoblauch hacken. Butter und Öl in einem Topf erhitzen, Zwiebel darin 4–5 Minuten glasig dünsten, Knoblauch kurz mitbraten.",
+        "Topf kurz vom Herd ziehen, beide Paprikasorten, Tomatenmark und Mehl unterrühren, dann nach und nach die Brühe einrühren.",
+        { "text": "Soße unter Rühren aufkochen und 5 Minuten sämig köcheln lassen.", "timer_min": 5 },
+        "Schmand einrühren (nicht mehr kochen), mit Salz und Pfeffer abschmecken. Eier pellen, halbieren und in der Soße kurz erwärmen.",
+        "Petersilie hacken. Reis auf Teller geben, Eier-Paprikasch darüber verteilen und mit Petersilie bestreuen."
+      ],
+      "tags": ["vegetarisch", "schnell", "Wohlfühlessen"],
+      "ablauf": [
+        "Reis aufsetzen – 18 min quellen",
+        "Eier kochen, parallel Zwiebeln schneiden",
+        "Paprikasoße ansetzen, 5 min köcheln",
+        "Schmand und Eier rein, anrichten"
+      ],
+      "utensilien": ["Kleiner Topf mit Deckel (Reis)", "Kleiner Topf (Eier)", "Mittelgroßer Topf (Soße)", "Schneebesen", "Schneidebrett und Messer"],
+      "vorab": ["Wasser für die Eier aufsetzen"]
+    },
+    {
+      "name": "Dublin Coddle – irischer Kartoffel-Würstchen-Topf aus dem Ofen",
+      "beschreibung": "Kartoffeln, Zwiebeln und Möhren schmoren mit Würstchen und Räuchertofu langsam in Brühe – rustikales irisches Seelenfutter, das der Ofen fast allein macht.",
+      "kueche": "irisch",
+      "typ": "Ofengericht",
+      "zeit_aktiv_min": 20,
+      "zeit_passiv_min": 50,
+      "portionen": 2,
+      "zutaten": [
+        "4 Stück vegetarische Bratwürstchen (ca. 250 g)",
+        "100 g Räuchertofu",
+        "1 EL Rapsöl",
+        "600 g festkochende Kartoffeln",
+        "2 Zwiebeln",
+        "2 Stück Möhren",
+        "1 Zehe Knoblauch",
+        "2 Zweige Thymian (oder ½ TL getrockneter Thymian)",
+        "1 Lorbeerblatt",
+        "400 ml Gemüsebrühe",
+        "1 EL Butter",
+        "½ Bund Petersilie",
+        "1 TL mittelscharfer Senf",
+        "Salz, Pfeffer",
+        "Brot zum Servieren"
+      ],
+      "schritte": [
+        "Ofen auf 180 °C Ober-/Unterhitze vorheizen.",
+        "Würstchen in 3 cm lange Stücke schneiden, Räuchertofu würfeln. Beides in einem ofenfesten Bräter im Öl 4–5 Minuten rundum anbraten, dann herausnehmen.",
+        "Kartoffeln schälen und in 1 cm dicke Scheiben schneiden, Zwiebeln in Ringe, Möhren in Scheiben schneiden, Knoblauch hacken.",
+        "Die Hälfte von Kartoffeln, Zwiebeln und Möhren in den Bräter schichten, salzen und pfeffern, Würstchen, Tofu, Knoblauch, Thymian und Lorbeer darauf verteilen und mit dem restlichen Gemüse bedecken.",
+        "Brühe mit Senf verrühren und angießen, Butter in Flöckchen obenauf setzen.",
+        { "text": "Zugedeckt 40 Minuten im Ofen schmoren, dann Deckel abnehmen und weitere 10 Minuten garen, bis die Kartoffeln weich sind.", "timer_min": 40 },
+        "Petersilie hacken, Lorbeer und Thymianzweige entfernen, Coddle mit Petersilie bestreuen und mit Brot servieren."
+      ],
+      "tags": ["vegetarisch", "Wohlfühlessen"],
+      "ablauf": [
+        "Ofen vorheizen, Würstchen und Tofu anbraten",
+        "Gemüse schneiden und in den Bräter schichten",
+        "Brühe angießen, ab in den Ofen",
+        "50 min schmoren – Zeit zum Aufräumen",
+        "Mit Petersilie und Brot servieren"
+      ],
+      "utensilien": ["Ofenfester Bräter mit Deckel (ca. 3 l)", "Schneidebrett und Messer", "Sparschäler", "Messbecher"],
+      "vorab": ["Ofen auf 180 °C vorheizen"]
+    }
+  ]
+}
